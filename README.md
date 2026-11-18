@@ -24,3 +24,9 @@
 本仓库是此项目后续 HTML Demo 的默认发布仓库。将最新的自包含 HTML 更新为根目录 `index.html`，推送至 `main`，GitHub Pages 自动更新。
 
 发布源：`main` 分支根目录。无需依赖安装、服务端或构建步骤。
+
+## 书生揭榜 · 报名组队机制演示
+
+新增独立分区（2026-11-18）：https://fengxingnuyan.github.io/case/shusheng-registration/
+
+演示个人报名、创建队伍、赛道队伍展示、申请加入与队长审批；顶部可切换体验身份和组队截止状态。使用虚拟数据，仅在本机保存，不连接真实赛事。设计与开发说明见该分区的 `guide.html`。
