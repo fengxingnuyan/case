@@ -60,8 +60,38 @@
 </style><style>
 .detail-content,.detail-title-block,#monthly-leaderboard,#monthly-own-row,#monthly-submissions,#weekly-delivery,#weekly-receipt,#task-project,#reward-next,.v6-config{scroll-margin-top:115px}.v6-config{border:1px dashed #b9c7bd;border-radius:8px;padding:16px 20px;margin:0 0 22px;background:#f7f8f3}.v6-config summary{cursor:pointer;color:#54766b;font-size:13px;font-weight:600}.v6-config-list{display:grid;gap:10px}.v6-config-row{display:grid;grid-template-columns:1.5fr 80px 120px;gap:12px;padding:12px;border:1px solid var(--line);border-radius:6px;background:#fff}.v6-config-row label{font-size:12px;display:flex;align-items:center;gap:7px}.v6-config-row input[type=number]{width:55px;padding:5px}.v6-config-wide{grid-column:1/-1}.v6-config-wide input{flex:1;min-width:0;padding:8px}.v6-component{padding:20px 0;border-top:1px solid var(--line)}.v6-component h3{margin:0 0 16px;display:flex;align-items:center;gap:10px}.v6-file{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;margin:9px 0;background:#f3f5ef;border:1px solid var(--line);border-radius:7px}.v6-file strong{font-size:13px;word-break:break-all}.v6-file small{display:block;color:#728078;font-size:11px;margin-top:5px}.v6-file .btn{font-size:11px;padding:7px 10px}.v6-error{color:#a63f35;font-size:13px;margin:8px 0}.v6-project{border-color:#b9cfc3;background:linear-gradient(115deg,#f7faf5,#fdfcf8)}.v6-project h2{font-size:24px}.v6-project .eyebrow{color:#658b78}.v6-reward-bridge{background:#edf4e9;border:1px solid #c4d6b9;border-radius:9px;padding:22px;margin:22px 0}.v6-reward-bridge h3{font-size:20px}.v6-mine-projects{padding-bottom:35px}.v6-config input[type=checkbox],.check-field input{accent-color:#54766b}.detail-content:focus,.detail-title-block:focus,#monthly-leaderboard:focus,#weekly-delivery:focus,#weekly-receipt:focus,#task-project:focus,#reward-next:focus{outline:none}.v6-config:focus{outline:2px solid #8cae99;outline-offset:3px}@media(max-width:600px){.v6-config-row{grid-template-columns:1fr 75px}.v6-config-row>label:nth-child(3){grid-column:1/-1}.v6-file{align-items:flex-start;flex-direction:column}.v6-project h2{font-size:21px}.detail-content,#monthly-leaderboard,#weekly-delivery,#weekly-receipt,#task-project{scroll-margin-top:90px}}
 
+</style><style>
+.ops-shell{max-width:1152px;margin:0 auto;padding:0 32px 64px;min-height:70vh}
+.ops-bar,.ops-selects,.ops-tabs,.ops-section-title,.ops-list article,.op-actions{display:flex;align-items:center;gap:16px}
+.ops-bar{justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:14px 0;margin-bottom:28px}
+.ops-tabs a{padding:5px 2px;color:#52615c}.ops-tabs a[aria-current]{font-weight:700;color:#1d5149;border-bottom:2px solid}
+.ops-selects{flex-wrap:wrap;gap:12px}.ops-selects label{font-size:12px;color:#62736d}
+.ops-selects select{margin-left:4px;background:white;border:1px solid #ccd7cd;border-radius:6px;padding:6px;color:#213d37;max-width:100%}
+.ops-lead{display:grid;grid-template-columns:1.55fr 1fr;gap:30px;align-items:center;padding:clamp(25px,4vw,52px);border:1px solid #ced9ca;border-radius:12px;background:linear-gradient(115deg,#eff3e9,#fafaf2 63%,#e2ece4)}
+.ops-lead h1{font-size:clamp(29px,4vw,46px);margin:8px 0 13px;line-height:1.3}.ops-lead small,.ops-balance span{font-size:13px;color:#4d655b}
+.ops-lead p{max-width:29em;color:#55635b;margin-bottom:22px}.ops-balance{justify-self:center;border-left:1px solid #bdcfc3;padding:12px 30px;display:grid;gap:10px}
+.ops-balance strong{color:#25493e;font:normal 52px/1.1 Georgia,serif}.ops-balance em{font:normal 14px var(--sans)}.ops-balance a,.ops-help a{color:#315b53;text-decoration:underline;text-underline-offset:4px}
+.ops-shortcuts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0 36px}
+.ops-shortcuts a{display:flex;align-items:center;justify-content:space-between;padding:19px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.ops-shortcuts a:hover{border-color:#829c8f}.ops-shortcuts strong,.ops-shortcuts small{display:block}.ops-shortcuts small,.ops-section-title small,.ops-list small{color:#607069}
+.ops-section-title,.ops-list article{justify-content:space-between}.ops-section-title h1,.ops-section-title h2{margin:0}.ops-section-title{margin-bottom:16px}
+.ops-empty,.ops-help,.op-card{padding:22px;border:1px solid var(--line);border-radius:8px;background:white}.ops-empty{color:#64716b;border-style:dashed}
+.ops-help{margin-top:24px}.ops-help summary{cursor:pointer;font-weight:600}.ops-help ol{padding-left:22px;line-height:1.85}
+.ops-list{display:grid;gap:12px}.ops-list article{padding:18px 23px;border:1px solid var(--line);background:white;border-radius:8px}
+.ops-list h3{margin:4px 0 6px;font-size:19px}.ops-list p{margin:0;color:#3f6156}.ops-shell #ops-content{scroll-margin-top:106px}
+.ops-shell .panel,.op-card{margin-bottom:18px}.ops-shell label{overflow-wrap:anywhere}
+.ops-active .cert-shortcut,.ops-active .header-actions .avatar,.ops-active .demo-ribbon button{display:none}
+.ops-handoff,.ops-bridge{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;border:1px solid #cdddcf;border-radius:8px;background:#edf3ea;padding:16px 20px;margin-top:20px}
+.ops-handoff span{color:#406054}.ops-bridge h2,.ops-bridge p{margin:0}.ops-bridge p{color:#637269;font-size:13px}
+.ops-shell .btn:focus-visible,.ops-shell summary:focus-visible,.ops-shell a:focus-visible{outline:3px solid #789e93;outline-offset:2px}
+.op-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:16px}
+.op-actions{flex-wrap:wrap;margin-top:14px}.op-field{display:grid;gap:5px;margin-bottom:12px}.op-field :is(input:not([type=checkbox]):not([type=radio]),select,textarea){width:100%;padding:10px;border:1px solid #cfd8d2;border-radius:5px;background:white}
+.ops-shell textarea{white-space:pre-wrap}.ops-shell a.btn{white-space:normal}.ops-shell .ops-table{overflow-x:auto}
+.ops-shell :is(td,th){overflow-wrap:anywhere}.ops-shell table td button{white-space:normal}.ops-shell input[type=checkbox],.ops-shell input[type=radio]{width:auto}
+@media(max-width:740px){.ops-shell{padding:0 15px 40px}.ops-bar{gap:8px;margin-bottom:16px}.ops-tabs{gap:12px}.ops-selects{gap:6px}.ops-selects select{max-width:185px}.ops-lead{grid-template-columns:1fr;gap:18px}.ops-balance{justify-self:stretch;border-left:0;border-top:1px solid #bdcfc3;padding:12px 0 0}.ops-balance strong{font-size:34px}.ops-shortcuts{grid-template-columns:1fr;gap:7px;margin-bottom:24px}.ops-shortcuts a{padding:12px 16px}.ops-list article{align-items:flex-start;flex-wrap:wrap}.op-card,.ops-empty{padding:15px}.ops-shell .form-grid{grid-template-columns:1fr}}
+
 </style></head>
-<body><a class="skip-link" href="#main">跳转到主要内容</a><div class="demo-ribbon"><span><i></i> 产品评审 Demo <b>·</b> 周月榜为虚构样例 · 金榜海报由用户提供，状态与资产为演示</span><button data-action="wf-review-panel">演示控制 <span aria-hidden="true">↗</span></button></div><header class="site-header"><div class="header-inner"><a class="brand" href="#home" aria-label="端砚揭榜首页"><span class="brand-seal">砚</span><span>端砚<span class="brand-dot">·</span>揭榜<small>RESEARCH CHALLENGES</small></span></a><nav aria-label="赛事导航"><a href="#home" data-nav="home">榜题大厅</a><a href="#gold" data-nav="gold">金榜赛事</a><a href="#detail/m1/ranking" data-nav="ranking">月榜排行</a><a href="#mine" data-nav="mine">我的任务<span id="mine-count"></span></a></nav><div class="header-actions"><button class="btn btn-text cert-shortcut" data-action="wf-cert">出题方认证</button><button class="btn btn-primary" data-action="go-publish"><span aria-hidden="true">＋</span> 我要发榜</button><button class="avatar" data-action="profile" aria-label="个人参与资料">林</button></div><button class="mobile-menu btn btn-secondary" data-action="mobile-menu" aria-label="展开导航">☰</button></div></header><main id="main" tabindex="-1"></main><footer class="site-footer"><div><strong>端砚 · 揭榜</strong><span>从一个问题，走向下一次发现。</span></div><div><button data-action="guide">参与指南</button><a href="https://discovery.intern-ai.org.cn/" target="_blank" rel="noopener">端砚平台 ↗</a><small>独立赛事页面 · 交互演示 V0.6</small></div></footer><dialog id="app-dialog" aria-labelledby="dialog-title"><div class="dialog-header"><div><span class="eyebrow">DUANYAN · CHALLENGES</span><h2 id="dialog-title"></h2></div><button class="icon-btn" data-action="close-modal" aria-label="关闭弹窗">×</button></div><div id="dialog-body"></div></dialog><div id="toast" role="status" aria-live="polite"></div><script>
+<body><a class="skip-link" href="#main">跳转到主要内容</a><div class="demo-ribbon"><span><i></i> 产品评审 Demo <b>·</b> 本机模拟身份与账目 · 进度保存在当前浏览器</span><button data-action="wf-review-panel">演示控制 <span aria-hidden="true">↗</span></button></div><header class="site-header"><div class="header-inner"><a class="brand" href="#ops7/board" aria-label="端砚揭榜工作台"><span class="brand-seal">砚</span><span>端砚<span class="brand-dot">·</span>揭榜<small>RESEARCH CHALLENGES</small></span></a><nav aria-label="赛事导航"><a href="#ops7/board" data-nav="ops7">运营工作台</a><a href="#home" data-nav="home">系列赛事</a><a href="#gold" data-nav="gold">大型赛事</a><a href="#detail/m1/ranking" data-nav="ranking">挑战排行</a><a href="#mine" data-nav="mine">我的任务<span id="mine-count"></span></a></nav><div class="header-actions"><button class="btn btn-text cert-shortcut" data-action="wf-cert">出题方认证</button><a class="btn btn-primary" href="#ops7/publish"><span aria-hidden="true">＋</span> 发布轻量任务</a><button class="avatar" data-action="profile" aria-label="个人参与资料">林</button></div><button class="mobile-menu btn btn-secondary" data-action="mobile-menu" aria-label="展开导航">☰</button></div></header><main id="main" tabindex="-1"></main><footer class="site-footer"><div><strong>端砚 · 揭榜</strong><span>从一个问题，走向下一次发现。</span></div><div><button data-action="guide">参与指南</button><a href="https://discovery.intern-ai.org.cn/" target="_blank" rel="noopener">端砚平台 ↗</a><small>独立赛事页面 · 交互演示 V0.7</small></div></footer><dialog id="app-dialog" aria-labelledby="dialog-title"><div class="dialog-header"><div><span class="eyebrow">DUANYAN · CHALLENGES</span><h2 id="dialog-title"></h2></div><button class="icon-btn" data-action="close-modal" aria-label="关闭弹窗">×</button></div><div id="dialog-body"></div></dialog><div id="toast" role="status" aria-live="polite"></div><script>
 (function(){
   'use strict';
   const icons={arrow:'M4 12h16m-6-6 6 6-6 6',chevron:'m9 5 7 7-7 7',search:'m21 21-5-5M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0',plus:'M12 5v14M5 12h14',check:'m5 12 4 4L19 6',close:'m6 6 12 12M18 6 6 18',clock:'M12 8v5l3 2M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0',user:'M20 21v-2a7 7 0 0 0-14 0v2M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0',users:'M17 21v-2a6 6 0 0 0-12 0v2M14 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0M19 4a4 4 0 0 1 0 8m0 3a6 6 0 0 1 3 5',file:'M14 2H5v20h14V7zm0 0v6h5M8 12h8M8 16h5',flask:'M9 3h6m-5 0v7L4 20q-1 2 2 2h12q3 0 2-2l-6-10V3M7 16h10',layers:'m12 3 10 6-10 6L2 9zm-10 9 10 6 10-6M2 17l10 6 10-6',chart:'M4 3v17h17M8 15l4-5 4 2 5-7',trophy:'M8 3h8v7a4 4 0 0 1-8 0zm0 2H4v3a4 4 0 0 0 4 4m8-7h4v3a4 4 0 0 1-4 4M12 14v6m-4 1h8',shield:'m12 2 8 4v6c0 5-8 10-8 10S4 17 4 12V6zm-5 10 3 3 6-6',download:'M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4',upload:'M12 16V4m-5 5 5-5 5 5M4 17v4h16v-4',book:'M3 3h7l2 2 2-2h7v17h-7l-2 2-2-2H3zm9 2v17',spark:'m12 2 3 7 7 3-7 3-3 7-3-7-7-3 7-3z',settings:'M4 6h16M4 12h16M4 18h16M8 3v6m8 0v6m-6 0v6',refresh:'M20 7V2l-3 3a9 9 0 1 0 4 9M20 7h-5',info:'M12 11v6m0-10v1M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0',lock:'M6 10h12v12H6zm2 0V6a4 4 0 0 1 8 0v4',mail:'M3 5h18v14H3zm0 0 9 8 9-8',calendar:'M4 5h16v16H4zm0 5h16M8 2v6m8-6v6',database:'M20 5c0 4-16 4-16 0s16-4 16 0v14c0 4-16 4-16 0V5m0 7c0 4 16 4 16 0',code:'m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 20',leaf:'M20 3C4 2 1 15 8 19c8 5 14-5 12-16ZM4 22 17 7',external:'M14 3h7v7m0-7L10 14M9 3H3v18h18v-6',bookmark:'M6 3h12v19l-6-4-6 4z'};
@@ -1030,6 +1060,1344 @@
   D.closeModal=()=>{const form=document.querySelector('[data-form="v6-weekly"]');if(form)readWeekly(form);baseClose();dialogOpener?.focus?.({preventScroll:true});};
   document.addEventListener('click',event=>{const a=event.target.closest?.('a[href^="#"]');if(a){positions.set(location.hash,window.scrollY||0);routeChange=true;}},true);
   window.addEventListener('storage',event=>{if(event.key!=='duanyan-jiebang-demo-v1')return;try{const incoming=JSON.parse(event.newValue||'{}');if(incoming.externalFormReceipts)D.state.externalFormReceipts=incoming.externalFormReceipts;}catch{}});
+})();
+
+</script><script>
+(function () {
+  'use strict';
+  const D = window.DY;
+  const O = D.ops7 = {};
+  const key = 'duanyan-ops-demo-v7';
+  const organizations = ['澄明科研软件（产业方）', '端砚社区运营组', '青岚计算实验室（合作方）'];
+  const users = ['小林', '小周', '小陈', '小唐', '小徐'];
+  const roles = {org:'发题组织', operator:'端砚运营', user:'参与者'};
+  const taskStates = {draft:'草稿', pending:'待审题', returned:'需修改', published:'招募中', closing:'停止招募', closed:'已结算'};
+  function initial() {
+    return {version:7, org:organizations[0], role:'org', user:users[0], packs:[], tasks:[], entries:[]};
+  }
+  function read() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(key) || 'null');
+      if (saved?.version === 7 && ['packs','tasks','entries'].every(k => Array.isArray(saved[k]))) return saved;
+    } catch { /* A local file may run with storage disabled. */ }
+    return initial();
+  }
+  let state = read();
+  const esc = O.esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  O.store = () => state;
+  O.role = name => state.role === name;
+  O.user = () => state.user;
+  O.id = prefix => prefix + '-' + (globalThis.crypto?.randomUUID?.() || Date.now().toString(36) + Math.random().toString(36).slice(2));
+  O.money = value => Number(value || 0).toLocaleString('zh-CN', {maximumFractionDigits:2});
+  O.toast = message => D.toast(message);
+  O.save = () => {
+    try { localStorage.setItem(key, JSON.stringify(state)); return true; }
+    catch { O.toast('当前进度仅保存在本次打开的页面，浏览器未能保存。'); return false; }
+  };
+  O.taskBudget = id => {
+    const task = state.tasks.find(t => t.id === id);
+    const tracked = task?.ink?.enabled && ['published','closing','closed'].includes(task.status);
+    const allocated = tracked ? Number(task.ink.per) * Number(task.ink.slots) : 0;
+    let due = 0, paid = 0;
+    for (const item of state.entries.filter(e => e.taskId === id)) {
+      if (item.inkStatus === 'due') due += Number(item.inkAmount || 0);
+      if (item.inkStatus === 'paid') paid += Number(item.inkAmount || 0);
+    }
+    const remaining = allocated - due - paid;
+    return {allocated, due, paid, reserved:task?.status === 'closed' ? 0 : remaining, released:task?.status === 'closed' ? remaining : 0};
+  };
+  O.packAvailable = id => {
+    const pack = state.packs.find(p => p.id === id);
+    if (!pack || pack.status !== 'approved') return 0;
+    return state.tasks.filter(t => t.ink?.enabled && t.ink.packId === id).reduce((left, t) => {
+      const amounts = O.taskBudget(t.id);
+      return left - amounts.reserved - amounts.due - amounts.paid;
+    }, Number(pack.approved));
+  };
+  function path() {
+    const parts = location.hash.slice(1).split('/');
+    return {page:parts[0] === 'ops7' ? parts[1] || 'board' : 'board', id:parts[2] || ''};
+  }
+  const modern = () => !location.hash || location.hash === '#' || location.hash.startsWith('#ops7') || location.hash === '#main';
+  O.go = target => {
+    if (location.hash === '#ops7/' + target) O.render();
+    else location.hash = 'ops7/' + target;
+  };
+  function link(target, label, primary = false) {
+    return '<a class="btn ' + (primary ? 'btn-primary' : 'btn-secondary') + '" href="#ops7/' + esc(target) + '">' + esc(label) + '</a>';
+  }
+  function switchButton(target, role, label) {
+    return '<button class="btn btn-primary" data-op="core-continue" data-target="' + esc(target) + '" data-role="' + esc(role) + '">' + esc(label) + ' <span aria-hidden="true">→</span></button>';
+  }
+  const myTasks = () => state.tasks.filter(t => t.org === state.org);
+  const publicTasks = () => state.tasks.filter(t => ['published','closing','closed'].includes(t.status));
+  const myPacks = () => state.packs.filter(p => p.org === state.org);
+  function handoff(page,id) {
+    const pack = page === 'packs' && state.packs.find(p=>p.id===id && p.org===state.org);
+    const task = ['approve','manage','task'].includes(page) && state.tasks.find(t=>t.id===id);
+    let next;
+    if (pack?.status==='pending' && O.role('org')) next=['在本页审核墨点包','packs/'+id,'operator'];
+    else if(pack?.status==='approved' && O.role('operator')) next=['使用获批额度发题','publish','org'];
+    else if(task?.status==='pending' && O.role('org')) next=['在本页审核任务','approve/'+id,'operator'];
+    else if(task && ['published','closing','closed'].includes(task.status)) {
+      const mine=state.entries.find(e=>e.taskId===id && e.user===state.user);
+      if (O.role('user') && mine?.status==='submitted') next=['查看本题待验收材料','manage/'+id,'org'];
+      else if (!O.role('user') && (task.status==='published'||mine)) next=[mine?.inkStatus==='due'?'领取本次墨点':mine?.status==='returned'?'补交指定材料':'查看参与者页面','task/'+id,'user'];
+      else if(O.role('user') && mine?.status==='approved') next=['继续评优与对账','manage/'+id,'org'];
+    }
+    return next ? '<aside class="ops-handoff"><span>下一步 · '+roles[next[2]]+'</span>'+switchButton(next[1],next[2],next[0])+'</aside>' : '';
+  }
+  function openStep() {
+    const tasks = myTasks().slice().reverse();
+    const task = tasks.find(t => t.status !== 'closed') || tasks[0];
+    if (task) {
+      if (['draft','returned'].includes(task.status)) return ['填写活动并提交审核', 'publish/'+task.id, 'org'];
+      if (task.status === 'pending') return ['以端砚运营身份审题', 'approve/'+task.id, 'operator'];
+      const entries = state.entries.filter(e => e.taskId === task.id);
+      if (entries.some(e => e.status === 'submitted')) return ['以组织身份验收交付','manage/'+task.id,'org'];
+      if (entries.some(e => e.user === state.user && e.inkStatus === 'due')) return ['以参与者身份领取墨点','task/'+task.id,'user'];
+      if (task.status === 'closing' || entries.some(e => e.status === 'approved')) return ['管理评优、发奖与结算','manage/'+task.id,'org'];
+      if (task.status === 'published') return ['以参与者身份体验任务','task/'+task.id,'user'];
+      return ['查看结算和奖励记录','manage/'+task.id,'org'];
+    }
+    const packs = myPacks().slice().reverse();
+    if (packs.some(p => p.status === 'approved')) return ['用组织额度发布活动','publish','org'];
+    const current = packs[0];
+    if (current?.status === 'pending') return ['以端砚运营身份审核申请包','packs/'+current.id,'operator'];
+    if (current?.status === 'returned') return ['补充申请材料','packs/'+current.id,'org'];
+    return ['申请第一个墨点包','packs/new','org'];
+  }
+  function taskList(tasks, mode) {
+    if (!tasks.length) return '<div class="ops-empty">这里还没有活动。'+(mode === 'org' ? '可以先保存一份发题草稿。':'组织通过审题后，参与者就能在这里揭榜。')+'</div>';
+    return '<div class="ops-list">' + tasks.slice().reverse().map(task => {
+      const active = ['published','closing','closed'].includes(task.status);
+      const target = mode === 'user' ? 'task/' : mode === 'operator' || task.status === 'pending' ? 'approve/' : active ? 'manage/' : 'publish/';
+      const prizes = [task.ink?.enabled ? '每人 '+task.ink.per+' 墨点' : '', task.cash?.enabled ? '现金奖池 ¥'+O.money(task.cash.total) : '', task.noncash?.enabled ? '非现金权益' : ''].filter(Boolean).join(' · ') || '未设奖励';
+      return '<article><div><small>'+esc(task.org)+' · '+esc(taskStates[task.status] || task.status)+'</small><h3>'+esc(task.title || '未命名草稿')+'</h3><p>'+esc(prizes)+'</p></div>'+link(target+task.id,mode === 'user'?'查看与参与':active?'管理任务':task.status === 'pending'?'查看审核':'继续编辑')+'</article>';
+    }).join('')+'</div>';
+  }
+  function board() {
+    const [label,target,role] = openStep();
+    const available = myPacks().reduce((n,p) => n+O.packAvailable(p.id),0);
+    return '<section class="ops-lead"><div><small>端砚 · 轻量任务</small><h1>揭榜运营工作台</h1><p>从组织的墨点预算开始，发布一道任务，跟进每份交付和每笔奖励。</p>'+switchButton(target,role,label)+'</div><div class="ops-balance"><span>当前组织可分配额度</span><strong>'+O.money(available)+' <em>墨点</em></strong><a href="#ops7/packs">查看申请包与流水 ↗</a></div></section>'+
+      '<div class="ops-shortcuts">'+[['packs','组织墨点包','查看额度和发放明细'],['publish','发起轻量任务','配置交付、验收与奖励'],['published','我发布的任务','收件、补正、评优与兑现']].map(([url,title,sub])=>'<a href="#ops7/'+url+'"><div><strong>'+title+'</strong><small>'+sub+'</small></div><span>↗</span></a>').join('')+'</div>'+
+      '<div class="ops-section-title"><h2>轻量任务大厅</h2><small>'+publicTasks().length+' 个活动</small></div>'+taskList(publicTasks(),'user')+
+      '<details class="ops-help"><summary>第一次试走：从申请到结算</summary><ol><li>选择发题组织，申请 1,000 墨点。</li><li>切到端砚运营，批准该申请包。</li><li>回到组织，发题时选包，勾选奖励，预览并提审。端砚运营通过审题后即进入大厅。</li><li>切到参与者，领题、交付。组织可以退回补正，用户沿原任务修改。</li><li>验收通过后领取完成型墨点。组织可另行评优及兑现，结清任务后到包详情核对余额。</li></ol><a href="#home">浏览系列赛事与科研挑战 ↗</a></details>';
+  }
+  function listPublished() {
+    if (O.role('operator')) return '<h1>活动审核</h1>'+taskList(state.tasks.filter(t=>t.status==='pending'),'operator');
+    if (O.role('user')) return '<h1>我的参与</h1>'+taskList(publicTasks().filter(t=>state.entries.some(e=>e.taskId===t.id && e.user===state.user)),'user');
+    return '<div class="ops-section-title"><h1>我发布的任务</h1>'+link('publish','发布轻量任务',true)+'</div>'+taskList(myTasks(),'org');
+  }
+  const option=(value,current,label=value)=>'<option value="'+esc(value)+'" '+(current===value?'selected':'')+'>'+esc(label)+'</option>';
+  function toolbar(page) {
+    const caption = O.role('user') ? '参与者' : '发题组织';
+    const context = O.role('user') ? '<select id="ops-user">'+users.map(u=>option(u,state.user)).join('')+'</select>' :
+      '<select id="ops-org">'+organizations.map(org=>option(org,state.org)).join('')+'</select>';
+    const items = [['board','工作台'],['packs','墨点包'],['published',O.role('operator')?'待审活动':O.role('user')?'我的参与':'我发布的任务']];
+    return '<div class="ops-bar"><div class="ops-tabs">'+items.map(([url,title])=>'<a '+(page===url?'aria-current="page"':'')+' href="#ops7/'+url+'">'+title+'</a>').join('')+'</div><div class="ops-selects"><label>演示身份 <select id="ops-role">'+Object.entries(roles).map(([id,label])=>option(id,state.role,label)).join('')+'</select></label><label>'+caption+' '+context+'</label></div></div>';
+  }
+  let previous = '';
+  O.render = () => {
+    if (!modern()) return;
+    const {page,id}=path();
+    const views = {board,packs:O.renderPacks,publish:O.renderPublish,approve:O.renderTaskApproval,published:listPublished,task:O.renderTask,manage:O.renderManage};
+    const view=typeof views[page]==='function' && Object.hasOwn(views,page) ? views[page] : board;
+    const root=document.getElementById('main');
+    root.innerHTML='<div class="ops-shell">'+toolbar(page)+'<div id="ops-content">'+view(id)+handoff(page,id)+'</div></div>';
+    document.body.classList.remove('nav-open');
+    document.querySelectorAll('[data-nav]').forEach(el=>el.classList.toggle('active',el.dataset.nav==='ops7'));
+    if (previous !== location.hash) {
+      const old=previous; previous=location.hash;
+      if(old || page!=='board') document.getElementById('ops-content').scrollIntoView({block:'start',behavior:'instant'});
+    }
+  };
+  const previousRender=D.render;
+  D.render=()=>{
+    document.body.classList.toggle('ops-active',modern());
+    if(modern())O.render();else{previous='';previousRender();}
+  };
+  const oldHome=D.renderHome,oldMine=D.renderMine;
+  D.renderHome=()=>'<section class="ops-bridge page-width"><div><h2>轻量任务大厅</h2><p>组织新发布的任务、验收和墨点奖励</p></div>'+link('board','进入运营工作台',true)+'</section>'+
+    (publicTasks().length?'<div class="page-width">'+taskList(publicTasks(),'user')+'</div>':'')+oldHome().replace('data-action="go-publish"', 'data-op="core-continue" data-target="publish" data-role="org"');
+  D.renderMine=()=>'<section class="ops-bridge page-width"><div><h2>轻量任务记录</h2><p>查看新发布的活动、参与记录和到账情况</p></div>'+link('published','进入我的工作台')+'<a class="btn btn-secondary" href="#publish">科研挑战发题</a></section>'+oldMine();
+  document.addEventListener('click', event => {
+    const button=event.target.closest('[data-op]');
+    if(!button)return;
+    const name=button.dataset.op;
+    if(name==='core-continue') {
+      const target=button.dataset.target;
+      if(button.dataset.role==='org' && target.startsWith('manage/')){
+        const task=state.tasks.find(t=>t.id===target.slice(7));
+        if(task)state.org=task.org;
+      }
+      state.role=button.dataset.role;O.save();O.go(target);return;
+    }
+    if(name.startsWith('pkg-')) O.packAction(name,button);
+    if(name.startsWith('pub-')) O.publishAction(name,button);
+    if(name.startsWith('ent-')) O.entryAction(name,button);
+  });
+  document.addEventListener('change', event=>{
+    const field=event.target;
+    const keyName={'ops-role':'role','ops-org':'org','ops-user':'user'}[field.id];
+    if(!keyName)return;
+    state[keyName]=field.value;O.save();O.render();
+  });
+  document.addEventListener('submit',event=>{
+    const form=event.target;
+    const name=form.dataset.opForm;
+    if(!name)return;
+    event.preventDefault();
+    if(name.startsWith('pkg-')) O.packSubmit(form);
+    if(name.startsWith('pub-')) O.publishSubmit(form);
+    if(name.startsWith('ent-')) O.entrySubmit(form);
+  });
+  window.addEventListener('storage',event=>{if(event.key===key){state=read();if(modern())O.render();}});
+})();
+
+</script><script>
+(function () {
+  'use strict';
+
+  const O = window.DY.ops7;
+  const escape = value => O.esc(String(value ?? ''));
+  const number = value => Number(value || 0).toLocaleString('zh-CN');
+  const pointLimit = Number.MAX_SAFE_INTEGER;
+  const statusLabels = { pending: '待运营审核', approved: '已批准', returned: '待补充' };
+  const activeRole = role => O.store().role === role;
+  const route = path => '#ops7/' + path;
+  const anchor = (path, label, primary = false) => (
+    `<a class="btn ${primary ? 'btn-primary' : 'btn-secondary'}" href="${escape(route(path))}">${escape(label)}</a>`
+  );
+
+  function owned(pack) {
+    return activeRole('org') && pack.org === O.store().org;
+  }
+
+  function canRead(pack) {
+    return owned(pack) || activeRole('operator');
+  }
+
+  function getPack(id) {
+    return O.store().packs.find(pack => pack.id === id);
+  }
+
+  function displayTime(value) {
+    if (!value) return '';
+    const date = new Date(value);
+    return Number.isNaN(date.getTime()) ? escape(value) : escape(date.toLocaleString('zh-CN', {hour12: false}));
+  }
+
+  function emptyView(message) {
+    return `<section class="panel"><p>${escape(message)}</p><div class="actions">${anchor('board', '返回工作台')}</div></section>`;
+  }
+
+  function submissionForm(pack) {
+    const update = !!pack;
+    return `<section class="panel"><h2>${update ? '补充墨点包申请' : '申请组织墨点包'}</h2>
+      <p>以「${escape(O.store().org)}」的身份为多项活动申请预算。端砚运营批准后，组织可分配每道题的人数与单人墨点。</p>
+      ${update ? `<p class="notice">退回意见：${escape(pack.reviewNote)}</p>` : ''}
+      <form data-op-form="pkg-request" data-pack="${escape(pack?.id)}">
+        <label class="field">墨点包名称<input name="packTitle" required maxlength="70" value="${escape(pack?.title)}" placeholder="例如：冬季科研工具体验计划"></label>
+        <label class="field">使用计划与估算依据<textarea name="packPurpose" required maxlength="1200" rows="3" placeholder="计划支持哪些活动、多少人、预计每人多少墨点">${escape(pack?.purpose)}</textarea></label>
+        <label class="field">批量申请总额（墨点）<input name="packRequested" type="number" required step="1" min="1" max="${pointLimit}" value="${escape(pack?.requested)}" placeholder="例如：1000"></label>
+        <p class="notice" role="alert" data-pack-error hidden></p>
+        <div class="actions">
+          <button class="btn btn-primary" type="submit">${update ? '重新提交运营审核' : '提交运营审核'}</button>
+          ${update ? '' : '<button class="btn btn-secondary" type="button" data-op="pkg-example">填入演练样例</button>'}
+          ${anchor('packs', '返回列表')}
+        </div>
+      </form>
+    </section>`;
+  }
+
+  function packList() {
+    const state = O.store();
+    const packs = state.packs.filter(canRead).slice().reverse();
+    const pending = packs.filter(pack => pack.status === 'pending').length;
+    const title = activeRole('operator') ? '组织墨点包审核' : '组织墨点包';
+    return `<section class="panel"><h2>${title}</h2>
+      <p>${activeRole('operator')
+        ? `待审核 ${pending} 项。批准包额度后，可逐包查看活动分配和个人发放。`
+        : `${escape(state.org)} · 查看获批余额，或申请下一批墨点。`}</p>
+      ${activeRole('org') ? `<div class="actions">${anchor('packs/new', '申请墨点包', true)}</div>` : ''}
+      ${packs.length ? `<div style="overflow-x:auto"><table class="ops-table"><thead><tr><th>墨点包 / 组织</th><th>状态</th><th>申请</th><th>批准</th><th>可分配</th><th>操作</th></tr></thead><tbody>
+      ${packs.map(pack => `<tr><td><strong>${escape(pack.title)}</strong><br><small>${escape(pack.org)}</small></td><td>${escape(statusLabels[pack.status])}</td><td>${number(pack.requested)}</td><td>${pack.status === 'approved' ? number(pack.approved) : '—'}</td><td>${pack.status === 'approved' ? number(O.packAvailable(pack.id)) : '—'}</td><td>${anchor('packs/' + encodeURIComponent(pack.id), pack.status === 'pending' && activeRole('operator') ? '审核申请' : '查看详情')}</td></tr>`).join('')}
+      </tbody></table></div>` : '<p class="notice">当前没有申请记录。组织可以从一笔批量申请开始演练。</p>'}
+    </section>`;
+  }
+
+  function reviewForm(pack) {
+    return `<section class="panel"><h3>审核申请</h3>
+      <form data-op-form="pkg-review" data-pack="${escape(pack.id)}" novalidate>
+        <label class="field">处理结果<select name="decision"><option value="approve">批准额度</option><option value="return">退回补充</option></select></label>
+        <label class="field">批准总额（墨点）<input name="amount" type="number" min="1" max="${Number(pack.requested)}" step="1" value="${Number(pack.requested)}"></label>
+        <label class="field">审核意见<textarea name="reason" rows="2" maxlength="800" placeholder="核减或退回时填写原因"></textarea></label>
+        <p class="notice" data-pack-error role="alert" hidden></p>
+        <div class="actions"><button class="btn btn-primary" type="submit">确认审核结果</button></div>
+      </form>
+    </section>`;
+  }
+
+  function totalsFor(pack) {
+    const tasks = O.store().tasks.filter(task => task.ink?.enabled && task.ink.packId === pack.id);
+    const rows = tasks.map(task => ({task, budget: O.taskBudget(task.id)}))
+      .filter(row => row.budget.allocated > 0);
+    const totals = rows.reduce((sum, {budget}) => {
+      for (const key of ['reserved', 'due', 'paid']) sum[key] += budget[key];
+      return sum;
+    }, {reserved: 0, due: 0, paid: 0});
+    return {rows, totals};
+  }
+
+  function entryDetails(task, packId) {
+    const entries = O.store().entries.filter(entry =>
+      entry.taskId === task.id && entry.packId === packId && ['due', 'paid'].includes(entry.inkStatus)
+    );
+    return `<details><summary>个人明细（${entries.length}）</summary>
+      ${entries.length ? `<ul>${entries.map(entry => `<li>${escape(entry.user)} · ${number(entry.inkAmount)} 墨点 · ${entry.inkStatus === 'paid' ? '演示已到账' : '待到账'}<br><small>交付编号 ${escape(entry.id)}</small></li>`).join('')}</ul>` : '<p>本题尚无个人墨点资格记录。</p>'}
+      ${owned(getPack(packId)) ? anchor('manage/' + encodeURIComponent(task.id), '处理本题交付') : ''}
+    </details>`;
+  }
+
+  function reconciliation(pack) {
+    const {rows, totals} = totalsFor(pack);
+    const available = O.packAvailable(pack.id);
+    const reconciled = available + totals.reserved + totals.due + totals.paid === pack.approved;
+    return `<section class="panel"><h3>包内对账</h3>
+      <div class="ops-pack-metrics" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:12px;margin:1rem 0">
+        ${[['已批准', pack.approved], ['可分配', available], ['任务剩余预留', totals.reserved], ['个人待到账', totals.due], ['个人已到账', totals.paid]].map(([label, amount]) =>
+          `<div><small>${label}</small><br><strong>${number(amount)}</strong></div>`).join('')}
+      </div><p class="notice">${reconciled ? '已核平' : '需复核'} · 可分配＋任务剩余预留＋个人待到账＋个人已到账＝批准额度。</p>
+      ${rows.length ? `<div style="overflow-x:auto"><table class="ops-table"><thead><tr><th>任务</th><th>初始划拨</th><th>剩余预留</th><th>待到账</th><th>已到账</th><th>已归包</th><th>追溯</th></tr></thead><tbody>${rows.map(({task, budget}) => `<tr><td>${escape(task.title)}</td>${['allocated', 'reserved', 'due', 'paid', 'released'].map(key => `<td>${number(budget[key])}</td>`).join('')}<td>${entryDetails(task, pack.id)}</td></tr>`).join('')}</tbody></table></div>`
+        : '<p>从本包发布有墨点的任务后，可在这里逐题查看预留、个人发放和结余归包。</p>'}
+    </section>`;
+  }
+
+  function history(pack) {
+    const events = pack.events || [];
+    return events.length ? `<section class="panel"><details><summary>申请与审核记录（${events.length}）</summary><ul>${events.map(event =>
+      `<li><small>${displayTime(event.at)}</small>　${escape(event.label)}　${number(event.amount)} 墨点${event.note ? ` · ${escape(event.note)}` : ''}</li>`).join('')}</ul></details></section>` : '';
+  }
+
+  function packDetail(pack) {
+    const approved = pack.status === 'approved';
+    return `<section class="panel"><h2>${escape(pack.title)}</h2>
+      <p>${escape(pack.org)} · ${escape(statusLabels[pack.status])} · 申请 ${number(pack.requested)} 墨点</p>
+      <p style="white-space:pre-line">${escape(pack.purpose)}</p>
+      ${pack.reviewNote ? `<p>运营意见：${escape(pack.reviewNote)}</p>` : ''}
+      ${pack.status === 'pending' && owned(pack) ? '<p class="notice">已提交。切换到「端砚运营」身份，可在本页审核这份申请。</p>' : ''}
+      ${approved && activeRole('operator') ? '<p class="notice">审核结果已保存。切换到「发题组织」身份，继续发布并分配本包额度。</p>' : ''}
+      <div class="actions">
+        ${approved && owned(pack) ? anchor('publish', '前往发布任务', true) : ''}
+        ${anchor('packs', '返回墨点包列表')}
+      </div></section>
+      ${pack.status === 'pending' && activeRole('operator') ? reviewForm(pack) : ''}
+      ${pack.status === 'returned' && owned(pack) ? submissionForm(pack) : ''}
+      ${approved ? reconciliation(pack) : ''}${history(pack)}`;
+  }
+
+  O.renderPacks = function renderPacks(id) {
+    if (activeRole('user')) return emptyView('请切换为发题组织或端砚运营以管理墨点包。');
+    if (id === 'new') return activeRole('org') ? submissionForm() : emptyView('请切换为发题组织以创建申请。');
+    if (!id) return packList();
+    const pack = getPack(id);
+    return pack && canRead(pack) ? packDetail(pack) : emptyView('当前身份无法查看该申请。');
+  };
+
+  function fail(form, message, name) {
+    const box = form.querySelector('[data-pack-error]');
+    if (box) {
+      box.textContent = message;
+      box.hidden = false;
+    }
+    if (name) form.elements.namedItem(name)?.focus();
+    return true;
+  }
+
+  function addEvent(pack, label, amount, note = '') {
+    if (!Array.isArray(pack.events)) pack.events = [];
+    pack.events.push({label, amount, note, at: new Date().toISOString()});
+  }
+
+  function submitRequest(form, values) {
+    if (!activeRole('org')) return fail(form, '请使用发题组织身份提交。');
+    const state = O.store();
+    const title = String(values.get('packTitle') || '').trim();
+    const purpose = String(values.get('packPurpose') || '').trim();
+    const requested = Number(values.get('packRequested'));
+    if (!title || title.length > 70) return fail(form, '填写70字以内的墨点包名称。', 'packTitle');
+    if (!purpose || purpose.length > 1200) return fail(form, '请说明用途与申请依据（1200字以内）。', 'packPurpose');
+    if (!Number.isSafeInteger(requested) || requested < 1 || requested > pointLimit) return fail(form, '请填写有效的正整数墨点额度。', 'packRequested');
+    let pack = getPack(form.dataset.pack);
+    if (form.dataset.pack && (!pack || !owned(pack) || pack.status !== 'returned')) {
+      return fail(form, '这份申请当前不能补充提交，请返回列表。');
+    }
+    if (!pack) {
+      pack = {id: O.id('pack'), org: state.org, createdAt: new Date().toISOString(), events: []};
+      state.packs.push(pack);
+      form.dataset.pack = pack.id;
+    }
+    Object.assign(pack, {title, purpose, requested, approved: 0, status: 'pending', reviewNote: ''});
+    addEvent(pack, pack.events?.length ? '组织补充后重提' : '组织提交', requested, purpose);
+    O.save();
+    O.go('packs/' + encodeURIComponent(pack.id));
+    O.render();
+    O.toast('已提交组织墨点包申请');
+    return true;
+  }
+
+  function submitReview(form, values) {
+    const pack = getPack(form.dataset.pack);
+    if (!activeRole('operator') || !pack || pack.status !== 'pending') return fail(form, '当前身份或状态无法审核，请刷新申请记录。');
+    const decision = values.get('decision');
+    const amount = Number(values.get('amount'));
+    const reason = String(values.get('reason') || '').trim();
+    if (decision !== 'return' && decision !== 'approve') return fail(form, '请选择审核结果。', 'decision');
+    if (decision === 'approve' && (!Number.isSafeInteger(amount) || amount < 1 || amount > pack.requested)) {
+      return fail(form, '批准额度必须为正整数，且不能超过申请额。', 'amount');
+    }
+    if ((decision === 'return' || amount !== pack.requested) && !reason) return fail(form, '请填写核减或退回原因，便于组织调整。', 'reason');
+    if (reason.length > 800) return fail(form, '审核意见最多800字。', 'reason');
+    pack.status = decision === 'return' ? 'returned' : 'approved';
+    pack.approved = decision === 'return' ? 0 : amount;
+    pack.reviewNote = reason;
+    pack.reviewedAt = new Date().toISOString();
+    addEvent(pack, decision === 'return' ? '运营退回' : '运营批准', pack.approved, reason);
+    O.save();
+    O.render();
+    O.toast(decision === 'return' ? '申请已退回组织补充' : '已批准组织墨点包');
+    return true;
+  }
+
+  O.packSubmit = function packSubmit(form) {
+    const type = form.dataset.opForm;
+    if (type === 'pkg-request') return submitRequest(form, new FormData(form));
+    if (type === 'pkg-review') return submitReview(form, new FormData(form));
+    return false;
+  };
+
+  O.packAction = function packAction(action, button) {
+    if (action !== 'pkg-example') return false;
+    if (!activeRole('org')) return false;
+    const form = button.closest('form');
+    if (!form) return false;
+    const samples = {
+      packTitle: '科研工具体验计划',
+      packPurpose: '计划分两项活动使用。年份筛选体验拟招募20人，每人20墨点，共400墨点；后续体验拟招募30人，每人20墨点，共600墨点。',
+      packRequested: '1000'
+    };
+    for (const [key, value] of Object.entries(samples)) form.elements.namedItem(key).value = value;
+    form.elements.namedItem('packTitle').focus();
+    return true;
+  };
+})();
+
+</script><script>
+(function () {
+  'use strict';
+  const D = window.DY;
+  const O = D.ops7 || (D.ops7 = {});
+  const esc = value => O.esc(String(value ?? ''));
+  const statuses = {draft:'草稿',pending:'待运营审题',returned:'待补充',published:'已发布',closing:'已停止招募',closed:'已结算'};
+  const components = {survey:'工具体验问卷', attachment:'附件上传', external:'外部表单及回执', result:'结果说明或证据'};
+  const checked = on => on ? ' checked' : '';
+  const selected = on => on ? ' selected' : '';
+  const hide = on => on ? ' hidden' : '';
+  const stamp = () => new Date().toISOString();
+  const state = () => O.store();
+  const taskById = id => state().tasks.find(task => task.id === id);
+  const packById = id => state().packs.find(pack => pack.id === id);
+  const ownPacks = () => state().packs.filter(pack => pack.org === state().org && pack.status === 'approved');
+  const editable = task => ['draft', 'returned'].includes(task.status);
+  const nowDay = (offset = 0) => {
+    const today = new Date();
+    today.setDate(today.getDate() + offset);
+    return [today.getFullYear(), String(today.getMonth() + 1).padStart(2,'0'), String(today.getDate()).padStart(2,'0')].join('-');
+  };
+  function emptyModules() {
+    return {
+      dataset:{enabled:false,name:'',url:'',access:'public'},
+      tool:{enabled:false,name:'',url:'',instructions:''},
+      skill:{enabled:false,name:'',version:'',io:'',metric:''}
+    };
+  }
+  function modulesOf(task) {
+    const values=emptyModules();
+    for(const key of Object.keys(values)) Object.assign(values[key],task.modules?.[key]||{});
+    return values;
+  }
+  function blank() {
+    return {
+      id:'', org:state().org, status:'draft', title:'', brief:'', resource:'', delivery:'', acceptance:'', quality:'',
+      deadline:nowDay(7), modules:emptyModules(), components:{survey:true, result:true, attachment:false, external:false, externalUrl:''},
+      ink:{enabled:false, packId:'', per:20, slots:20},
+      cash:{enabled:false, total:200, tiers:[{name:'优质反馈奖',count:2,amount:100}], criteria:'',method:''},
+      noncash:{enabled:false,text:'',image:'',criteria:'',method:'',trigger:'quality'}, reviewNote:''
+    };
+  }
+  function example(base) {
+    const approved = ownPacks();
+    const result = blank();
+    Object.assign(result, {
+      id:base.id, org:base.org, status:base.status, reviewNote:base.reviewNote, createdAt:base.createdAt,
+      title:'检验文献检索的年份筛选',
+      brief:'帮助检索产品团队判断年份筛选是否需要改进。请有文献检索经历的参与者，以自己熟悉的主题完成一次检索，预计15分钟。',
+      resource:'使用自己有权访问的文献检索工具，记录检索词，设置发表年份为2024年及以后，按相关性排序。',
+      delivery:'检查前10条（不足10条按实际条数），填写检查数、符合数、对应结果编号和对科研工作的影响。若检索失败，提交输入条件、报错和重试记录。',
+      acceptance:'操作具体可核对，符合数不超过检查数，至少提供一项相关结果依据并说明影响。失败分支需说明错误和重试结果。缺少材料时退回原提交补正。',
+      quality:'关键发现有可定位的证据，复核条件明确，能说明实际使用影响。正向使用案例和负面问题均可提名。'
+    });
+    result.ink = {enabled:true, packId:approved.find(pack => O.packAvailable(pack.id) >= 400)?.id || approved[0]?.id || '', per:20, slots:20};
+    result.cash = {enabled:true,total:200,tiers:[{name:'优质反馈奖',count:2,amount:100}],
+      criteria:'从验收通过的作品中，按证据可定位、方法可复核、影响明确三项评选。候选超额时优先有重复记录及直接对照者，同等时按首次正式提交时间排序。',
+      method:'由发题组织在收件及补正结束后公布名单，并于公布后5个工作日内向入选者支付。演练仅登记模拟兑现。'};
+    return result;
+  }
+  function link(path, label, primary = false) {
+    return '<a class="btn '+(primary?'btn-primary':'btn-secondary')+'" href="#ops7/'+esc(path)+'">'+esc(label)+'</a>';
+  }
+  function button(action, label, primary = false, extra = '') {
+    return '<button type="button" class="btn '+(primary?'btn-primary':'btn-secondary')+'" data-op="'+action+'" '+extra+'>'+esc(label)+'</button>';
+  }
+  function message(title, detail, path = 'board', action = '返回工作台') {
+    return '<section class="panel o7-pub"><h2>'+esc(title)+'</h2><p>'+esc(detail)+'</p>'+link(path,action)+'</section>';
+  }
+  function field(label, name, value, options = {}) {
+    const style = options.wide ? ' span' : '';
+    const size = options.maxlength ?? 2200;
+    const control = options.area
+      ? '<textarea name="'+name+'" rows="'+(options.rows||3)+'" maxlength="'+size+'" placeholder="'+esc(options.hint || '')+'">'+esc(value)+'</textarea>'
+      : '<input name="'+name+'" type="'+(options.type||'text')+'" value="'+esc(value)+'" maxlength="'+size+'" '+(options.attrs || '')+' placeholder="'+esc(options.hint || '')+'">';
+    return '<label class="op-field'+style+'"><span>'+esc(label)+'</span>'+control+'</label>';
+  }
+  function block(title, body) {
+    return '<section class="panel op-section"><h3>'+esc(title)+'</h3>'+body+'</section>';
+  }
+  function toggle(name, label, on) {
+    return '<label class="op-choice"><input type="checkbox" name="'+name+'" data-pub-toggle="'+name+'"'+checked(on)+'><span>'+esc(label)+'</span></label>';
+  }
+  function resourceEditor(task) {
+    const {dataset,tool,skill}=modulesOf(task);
+    const datasetFields=field('数据集名称','datasetName',dataset.name,{maxlength:100})+
+      field('文件页或申请入口','datasetUrl',dataset.url,{type:'url',hint:'https://…'})+
+      '<label class="op-field"><span>访问方式</span><select name="datasetAccess"><option value="public"'+selected(dataset.access==='public')+'>公开</option><option value="approval"'+selected(dataset.access==='approval')+'>申请后访问</option></select></label>';
+    const toolFields=field('工具或功能名称','toolName',tool.name,{maxlength:100})+
+      field('工具入口','toolUrl',tool.url,{type:'url',hint:'https://…'})+
+      field('操作说明','toolInstructions',tool.instructions,{area:true,wide:true,hint:'需要体验哪些功能、如何进入或启动'});
+    const skillFields=field('评审 Skill 名称','skillName',skill.name,{maxlength:100})+
+      field('版本','skillVersion',skill.version,{maxlength:50,hint:'例如 v1.0'})+
+      field('输入与输出','skillIO',skill.io,{area:true,hint:'交付中的哪些字段用于核查，输出哪些结论'})+
+      field('指标或判定依据','skillMetric',skill.metric,{area:true,hint:'例如检查条数与明细一致，异常交由验收人核查'});
+    const group=(key,label,on,inputs,note)=>'<div data-pub-section="'+key+'"'+hide(!on)+'><h4>'+label+'</h4><div class="op-grid">'+inputs+'</div><small>'+note+'</small></div>';
+    return '<div class="op-choices">'+toggle('datasetOn','数据集',dataset.enabled)+toggle('tool','功能工具',tool.enabled)+toggle('skill','评审 Skill',skill.enabled)+'</div>'+
+      group('datasetOn','数据集',dataset.enabled,datasetFields,'需申请的数据集请填写公开申请入口。')+
+      group('tool','功能工具',tool.enabled,toolFields,'参与者可从任务详情打开工具，查看操作要求。')+
+      group('skill','评审 Skill',skill.enabled,skillFields,'此演示登记辅助评审说明，最终验收由发题组织人工确认。');
+  }
+  function tierRow(tier) {
+    return '<div class="op-tier" data-pub-tier>'+
+      field('奖项或名次名称','tierName',tier.name,{maxlength:60})+
+      field('人数','tierCount',tier.count,{type:'number',attrs:'min="1" max="9999" step="1"'})+
+      field('每人奖金（元）','tierAmount',tier.amount,{type:'number',attrs:'min="0.01" max="1000000" step="0.01"'})+
+      button('pub-remove-tier','移除')+'</div>';
+  }
+  function inkEditor(task) {
+    const list = ownPacks();
+    const options = list.map(pack => '<option value="'+esc(pack.id)+'"'+selected(pack.id===task.ink.packId)+'>'+
+      esc(pack.title)+' · 可用 '+esc(O.packAvailable(pack.id))+' 墨点</option>').join('');
+    const selectedPack = list.find(pack=>pack.id===task.ink.packId);
+    const quoted = Number(task.ink.per || 0) * Number(task.ink.slots || 0);
+    const balance = selectedPack ? O.packAvailable(selectedPack.id) : 0;
+    return '<div data-pub-section="ink"'+hide(!task.ink.enabled)+'><div class="op-grid">'+
+      '<label class="op-field span"><span>来源墨点包</span><select name="packId"><option value=""'+selected(!selectedPack)+'>选择本组织已批准的包</option>'+options+'</select></label>'+
+      '<label class="op-field"><span>每人完成墨点</span><select name="per">'+[5,10,15,20,25,30,35,40,45,50].map(n=>'<option'+selected(n===Number(task.ink.per))+'>'+n+'</option>').join('')+'</select></label>'+
+      field('可领奖人数','slots',task.ink.slots,{type:'number',attrs:'min="1" max="10000" step="1"'})+'</div>'+
+      '<p class="op-meter" data-pub-ink-meter>'+esc(selectedPack ? '本题占用 '+quoted+' 墨点，包内可用 '+balance+'，发布后可用 '+(balance-quoted)+'。' : '预计占用 '+quoted+' 墨点，请选择来源包。')+'</p>'+
+      (list.length?'':'<p>当前组织还没有获批墨点包。可先保存草稿，再去「组织墨点包」申请并切换到端砚运营审批。</p>')+
+      '<small>此处档位为演示设置。首次有效完成产生一次资格。</small></div>';
+  }
+  function cashEditor(task) {
+    return '<div data-pub-section="cash"'+hide(!task.cash.enabled)+'>'+
+      field('总奖金（元）','cashTotal',task.cash.total,{type:'number',attrs:'min="0.01" step="0.01"'})+
+      '<div data-pub-tier-list>'+task.cash.tiers.map(tierRow).join('')+'</div>'+
+      button('pub-add-tier','增加奖项')+'<p class="op-meter" data-pub-cash-meter>奖项明细合计 ¥'+esc(task.cash.tiers.reduce((sum,tier)=>sum+tier.count*amountInCents(tier.amount),0)/100)+' / 总奖金 ¥'+esc(task.cash.total)+'</p>'+
+      '<div class="op-grid">'+field('现金奖评选标准','cashCriteria',task.cash.criteria,{area:true})+
+      field('现金发放方式与时间','cashMethod',task.cash.method,{area:true})+'</div></div>';
+  }
+  const safeImage = data => typeof data==='string' && /^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(data) && data.length<400000;
+  function imagePreview(data) {
+    return safeImage(data)?'<img alt="非现金奖励配图" width="200" height="112" src="'+esc(data)+'">'+button('pub-remove-image','移除配图'):'';
+  }
+  function noncashEditor(task) {
+    const prize = task.noncash;
+    return '<div data-pub-section="noncash"'+hide(!prize.enabled)+'><div class="op-grid">'+
+      field('实际奖励或权益','prizeText',prize.text,{area:true,wide:true,hint:'例如工具试用权益，注明时长、数量和范围'})+
+      '<label class="op-field span"><span>奖励触发条件</span><select name="prizeTrigger"><option value="quality"'+selected(prize.trigger!=='complete')+'>优质评选后获得</option><option value="complete"'+selected(prize.trigger==='complete')+'>有效完成后获得</option></select></label>'+
+      field('获得条件及名额','prizeCriteria',prize.criteria,{area:true})+field('发放方式与时间','prizeMethod',prize.method,{area:true})+'</div>'+
+      '<label class="op-field"><span>奖励图片（选填）</span><input type="file" name="prizeFile" accept="image/png,image/jpeg,image/webp"><small>演示规格 640 × 360 像素，PNG、JPEG、WebP，最多 280 KB。</small></label>'+
+      '<input type="hidden" name="prizeImage" value="'+esc(safeImage(prize.image)?prize.image:'')+'"><div class="op-image" data-pub-image-preview>'+imagePreview(prize.image)+'</div>'+
+      '<p class="op-error" role="status" data-pub-img-error></p></div>';
+  }
+  function formTask(form) {
+    const value = name=>String(form.elements.namedItem(name)?.value??'').trim();
+    const enabled = name=>!!form.elements.namedItem(name)?.checked;
+    const amount = name=>value(name)===''?'':Number(value(name));
+    const task = blank();
+    task.id = form.dataset.task || '';
+    ['title','brief','resource','delivery','acceptance','quality','deadline'].forEach(k=>task[k]=value(k));
+    Object.keys(components).forEach(key=>task.components[key]=enabled(key));
+    task.components.externalUrl = value('externalUrl');
+    task.modules = {
+      dataset:{enabled:enabled('datasetOn'),name:value('datasetName'),url:value('datasetUrl'),access:value('datasetAccess')||'public'},
+      tool:{enabled:enabled('tool'),name:value('toolName'),url:value('toolUrl'),instructions:value('toolInstructions')},
+      skill:{enabled:enabled('skill'),name:value('skillName'),version:value('skillVersion'),io:value('skillIO'),metric:value('skillMetric')}
+    };
+    task.ink = {enabled:enabled('ink'),packId:value('packId'),per:amount('per'),slots:amount('slots')};
+    const tiers = [...form.querySelectorAll('[data-pub-tier]')].map(row=>({
+      name:row.querySelector('[name=tierName]').value.trim(),
+      count:Number(row.querySelector('[name=tierCount]').value),
+      amount:Number(row.querySelector('[name=tierAmount]').value)
+    }));
+    task.cash = {enabled:enabled('cash'),total:amount('cashTotal'),tiers,criteria:value('cashCriteria'),method:value('cashMethod')};
+    task.noncash = {enabled:enabled('noncash'),text:value('prizeText'),image:value('prizeImage'),criteria:value('prizeCriteria'),method:value('prizeMethod'),trigger:value('prizeTrigger')||'quality'};
+    return task;
+  }
+  function amountInCents(n) {
+    return typeof n==='number' && Number.isFinite(n) && n>0 && n<=100000000 && /^\d+(\.\d{1,2})?$/.test(String(n))?Math.round(n*100):0;
+  }
+  function validLink(value) {
+    try {
+      const url=new URL(value);
+      return url.protocol==='https:' && !!url.hostname && !url.username && !url.password;
+    }catch{return false;}
+  }
+  function problems(task) {
+    const values = [];
+    const demand = (condition,field,message)=>{if(!condition)values.push({field,message});};
+    [['title','任务名称'],['brief','需求与目标人群'],['delivery','交付要求'],['acceptance','有效完成标准']].forEach(([key,label])=>demand(!!task[key],key,'请填写'+label+'。'));
+    demand(/^\d{4}-\d{2}-\d{2}$/.test(task.deadline) && task.deadline>=nowDay(),'deadline','请选择今天或以后的收件截止日期。');
+    demand(Object.keys(components).some(key=>task.components[key]),'survey','至少开启一种交付组件。');
+    if (task.components.external) {
+      demand(validLink(task.components.externalUrl),'externalUrl','外部表单需要可访问的 HTTPS 地址。');
+    }
+    const {dataset,tool,skill}=modulesOf(task);
+    if(dataset.enabled){
+      demand(dataset.name,'datasetName','请输入数据集名称。');
+      demand(validLink(dataset.url),'datasetUrl','请填写数据集页面或申请页的 HTTPS 地址。');
+      demand(['public','approval'].includes(dataset.access),'datasetAccess','请选择数据集访问方式。');
+    }
+    if(tool.enabled){
+      demand(tool.name,'toolName','请输入工具或功能名称。');
+      demand(validLink(tool.url),'toolUrl','请填写工具的 HTTPS 入口。');
+      demand(tool.instructions,'toolInstructions','请填写工具操作说明。');
+    }
+    if(skill.enabled){
+      demand(skill.name,'skillName','请输入评审 Skill 名称。');
+      demand(skill.version,'skillVersion','请注明评审 Skill 版本。');
+      demand(skill.io||skill.metric,'skillIO','请至少填写评审 Skill 的输入输出或判定指标。');
+    }
+    const ink=task.ink;
+    if(ink.enabled) {
+      const pack=packById(ink.packId);
+      demand(pack && pack.status==='approved' && pack.org===task.org,'packId','请选择本组织已经批准的墨点包。');
+      demand(Number.isInteger(ink.per)&&ink.per>=5&&ink.per<=50&&ink.per%5===0,'per','请从示例档位中选择单人墨点。');
+      demand(Number.isInteger(ink.slots)&&ink.slots>0&&ink.slots<=10000,'slots','可领奖人数须为1至10000的整数。');
+      if(pack && pack.org===task.org && pack.status==='approved'){
+        const needed=ink.per*ink.slots, available=O.packAvailable(pack.id);
+        demand(needed<=available,'packId','本题需要'+needed+'墨点，包内可用'+available+'墨点。请调整名额或选择其他包。');
+      }
+    }
+    if(task.cash.enabled) {
+      demand(amountInCents(task.cash.total)>0,'cashTotal','请填写有效总奖金，最多两位小数。');
+      demand(task.cash.tiers.length>0,'cashTotal','至少增加一个现金奖项。');
+      const names = new Set();
+      let sum=0;
+      task.cash.tiers.forEach(tier=>{
+        demand(tier.name && !names.has(tier.name),'tierName','奖项名称须填写且各档名称应唯一。');
+        names.add(tier.name);
+        demand(Number.isSafeInteger(tier.count)&&tier.count>0&&tier.count<=9999,'tierCount','每档人数须为1至9999的整数。');
+        demand(amountInCents(tier.amount)>0,'tierAmount','每名奖金须大于零且最多两位小数。');
+        sum+=tier.count*amountInCents(tier.amount);
+      });
+      demand(sum===amountInCents(task.cash.total),'cashTotal','各档人数 × 每名金额的合计须等于总奖金。');
+      demand(task.cash.criteria,'cashCriteria','请说明现金奖评选标准。');
+      demand(task.cash.method,'cashMethod','请说明现金奖发放方式和时间。');
+    }
+    if(task.noncash.enabled) {
+      demand(task.noncash.text,'prizeText','请填写非现金奖励的实际权益。');
+      demand(task.noncash.criteria,'prizeCriteria','请填写非现金奖励获得条件及名额。');
+      demand(task.noncash.method,'prizeMethod','请填写非现金奖励发放方式和时间。');
+      demand(['complete','quality'].includes(task.noncash.trigger||'quality'),'prizeTrigger','请选择获得非现金奖励的触发条件。');
+      demand(!task.noncash.image || safeImage(task.noncash.image),'prizeFile','配图无效，请移除并重新选择。');
+    }
+    return values;
+  }
+  function rules(task) {
+    const items=[['需求',task.brief],['工具、数据与使用说明',task.resource],['交付',task.delivery],['启用的组件',Object.entries(components).filter(([k])=>task.components[k]).map(([,text])=>text).join('、')],['验收标准',task.acceptance],['优质标准',task.quality]];
+    const {dataset,tool,skill}=modulesOf(task);
+    if(dataset.enabled)items.push(['数据集',dataset.name+' · '+(dataset.access==='public'?'公开 · '+dataset.url:'申请后访问')]);
+    if(tool.enabled)items.push(['功能工具',[tool.name,tool.url,tool.instructions].filter(Boolean).join('\n')]);
+    if(skill.enabled)items.push(['评审 Skill',[skill.name+' '+skill.version,skill.io,skill.metric,'由发题组织人工确认验收结论。'].filter(Boolean).join('\n')]);
+    if(task.components.external) items.push(['外部表单',task.components.externalUrl]);
+    const rewards=[];
+    if(task.ink.enabled) rewards.push('首次有效完成 '+task.ink.per+' 墨点 / 人，共 '+task.ink.slots+' 个名额');
+    if(task.cash.enabled) rewards.push('总奖金 ¥'+task.cash.total+'。'+task.cash.tiers.map(t=>t.name+' '+t.count+'人 × ¥'+t.amount).join('，')+'。'+task.cash.criteria+'。'+task.cash.method);
+    if(task.noncash.enabled) rewards.push((task.noncash.trigger==='complete'?'有效完成后获得':'优质评选后获得')+' · '+task.noncash.text+'。'+task.noncash.criteria+'。'+task.noncash.method);
+    items.push(['奖励',rewards.join('\n') || '本任务未设置奖励。']);
+    return '<div class="op-preview"><h3>'+esc(task.title||'未命名任务')+'</h3><p>'+esc(task.org)+' · 轻量任务 · '+esc(task.deadline||'待设置')+' 截止</p><dl>'+
+      items.filter(([,value])=>value).map(([label,value])=>'<dt>'+esc(label)+'</dt><dd>'+esc(value)+'</dd>').join('')+'</dl>'+
+      (task.noncash.enabled&&safeImage(task.noncash.image)?'<img width="200" src="'+esc(task.noncash.image)+'" alt="奖励配图">':'')+'</div>';
+  }
+  function report(form, issue) {
+    const error=form.querySelector('[data-pub-error]');
+    if(error){error.textContent=issue.message;error.setAttribute('role','alert');}
+    const target=form.querySelector('[name="'+issue.field+'"]');
+    if(target){target.setAttribute('aria-invalid','true');target.focus();target.scrollIntoView?.({block:'center',behavior:'smooth'});}
+    D.toast?.(issue.message);
+  }
+  function refreshMeters(form) {
+    const task=formTask(form), ink=task.ink;
+    if(ink.enabled) {
+      const pack=packById(ink.packId),need=ink.per*ink.slots;
+      form.querySelector('[data-pub-ink-meter]').textContent=pack
+        ? '本题占用 '+need+' 墨点，包内可用 '+O.packAvailable(pack.id)+'，发布后可用 '+(O.packAvailable(pack.id)-need)+'。'
+        : '预计占用 '+need+' 墨点。选择来源包后可查看分配后的余额。';
+    }
+    if(task.cash.enabled){
+      const sum=task.cash.tiers.reduce((s,t)=>s+t.count*amountInCents(t.amount),0)/100;
+      form.querySelector('[data-pub-cash-meter]').textContent='奖项明细合计 ¥'+sum+' / 总奖金 ¥'+(task.cash.total||0);
+    }
+  }
+  const css = '<style>.o7-pub h2{margin-bottom:6px}.o7-pub .op-header,.op-actions,.op-choices{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.o7-pub .op-header{justify-content:space-between;margin-bottom:18px}.o7-pub .op-section{padding:22px;margin:0 0 14px}.o7-pub .op-section h3{font-size:19px;margin:0 0 12px}.o7-pub .op-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.o7-pub .op-field{display:flex;flex-direction:column;min-width:0;gap:4px;font-size:13px}.o7-pub .op-field.span{grid-column:1/-1}.o7-pub .op-field input,.o7-pub .op-field select,.o7-pub .op-field textarea{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:5px;color:var(--ink);background:white;box-sizing:border-box}.o7-pub .op-field textarea{resize:vertical}.o7-pub .op-choice{display:inline-flex;align-items:center;gap:6px;cursor:pointer}.o7-pub input[type=checkbox]{accent-color:#315b5f;width:16px;height:16px}.o7-pub .op-section [data-pub-section]{margin:12px 0;padding:16px;background:var(--soft);border-radius:6px}.o7-pub [hidden]{display:none!important}.o7-pub .op-meter{margin:8px 0;color:#315b5f}.o7-pub .op-tier{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:9px;align-items:end;margin:10px 0}.o7-pub .op-image{display:flex;align-items:center;gap:12px;margin:10px 0}.o7-pub .op-preview dl{display:grid;grid-template-columns:minmax(70px,125px) 1fr;gap:8px}.o7-pub .op-preview dd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}.o7-pub .op-preview dt,.o7-pub small{color:#626a6a}.o7-pub .op-error{margin:5px 0;color:#9b382e}.o7-pub .op-note{background:#eff3ee;border-left:3px solid #839c89;padding:9px 12px;margin:8px 0}.o7-pub [aria-invalid=true]{border-color:#ae463c!important}@media(max-width:680px){.o7-pub .op-section{padding:14px}.o7-pub .op-grid{grid-template-columns:1fr}.o7-pub .op-tier{grid-template-columns:1fr 1fr}.o7-pub .op-tier>.op-field:first-child{grid-column:1/-1}.o7-pub .op-preview dl{grid-template-columns:1fr}}</style>';
+  function editor(task) {
+    return css+'<article class="o7-pub"><header class="op-header"><div><h2>发布轻量任务</h2><p>'+esc(state().org)+' · 工具体验反馈</p></div>'+button('pub-example','载入年份筛选示例')+'</header>'+
+      (task.reviewNote?'<p class="op-note">运营意见　'+esc(task.reviewNote)+'</p>':'')+
+      '<form novalidate data-op-form="pub-task" data-task="'+esc(task.id)+'">'+
+      block('任务介绍','<div class="op-grid">'+field('任务名称','title',task.title,{wide:true,maxlength:90,hint:'例如：检验文献检索的年份筛选'})+
+      field('需求与目标人群','brief',task.brief,{area:true,wide:true,hint:'谁参与，要体验什么，反馈如何使用'})+
+      field('通用资源与使用说明（选填）','resource',task.resource,{area:true,wide:true})+field('收件截止日期','deadline',task.deadline,{type:'date'})+'</div>')+
+      block('资源与辅助评审（选填）',resourceEditor(task))+
+      block('用户交付','<div class="op-choices">'+Object.entries(components).map(([key,label])=>toggle(key,label,task.components[key])).join('')+'</div><div data-pub-section="external"'+hide(!task.components.external)+'>'+
+      field('外部表单 HTTPS 地址','externalUrl',task.components.externalUrl,{type:'url',hint:'https://…'})+'<small>用户提交回执后，由组织核验。</small></div>'+
+      field('交付要求及证据','delivery',task.delivery,{area:true,wide:true,hint:'注明必需的参数、证据和失败时可提交的材料'}))+
+      block('验收与评优','<p>本模板由发题组织人工验收。</p><div class="op-grid">'+field('有效完成标准','acceptance',task.acceptance,{area:true})+
+      field('优质反馈标准（按需填写）','quality',task.quality,{area:true})+'</div>')+
+      block('奖励设置','<p>选中要提供的奖励，可组合或全部关闭。</p><div class="op-choices">'+toggle('ink','墨点',task.ink.enabled)+toggle('cash','现金奖励',task.cash.enabled)+toggle('noncash','非现金奖励',task.noncash.enabled)+'</div>'+
+      inkEditor(task)+cashEditor(task)+noncashEditor(task))+
+      '<div data-pub-preview></div><p class="op-error" data-pub-error role="status"></p><footer class="op-actions">'+
+      button('pub-save','保存草稿')+button('pub-preview','预览参与者页面')+'<button class="btn btn-primary" type="submit">提交运营审核</button></footer></form></article>';
+  }
+  O.renderPublish = function(id) {
+    const task=id?taskById(id):null;
+    if(!O.role('org')) return message('组织发题','请在上方切换为发题组织。','published','查看发题工作台');
+    if(id && (!task || task.org!==state().org)) return message('找不到这个组织的草稿','请从「我发布的任务」重新选择。','published','我发布的任务');
+    if(task&&!editable(task)) return O.renderTaskApproval(id);
+    return editor(task||blank());
+  };
+  O.renderTaskApproval = function(id) {
+    const task=taskById(id);
+    if(!task) return message('未找到任务','可回到工作台选择任务。');
+    if(!O.role('operator') && !(O.role('org')&&state().org===task.org)) return message('任务内容审核','请在上方切换端砚运营，或者使用所属组织查看。');
+    const ink=task.ink,pack=packById(ink.packId);
+    let controls='';
+    if(task.status==='pending'&&O.role('operator')){
+      controls='<form novalidate data-op-form="pub-review" data-task="'+esc(id)+'">'+field('审核意见（退回时必填）','reviewNote','',{area:true})+
+        '<p class="op-error" data-pub-error></p><div class="op-actions">'+button('pub-return','退回补充')+'<button type="submit" class="btn btn-primary">通过并发布</button></div></form>';
+    } else if(task.status==='pending') {
+      controls='<p class="op-note">已提交。切换上方「端砚运营」可审阅此题并发布。</p>'+link('published','我发布的任务');
+    } else if(editable(task)&&O.role('org')) {
+      controls=link('publish/'+id,'补充并编辑',true);
+    } else if(['published','closing','closed'].includes(task.status)) {
+      controls='<p class="op-note">参与者可在大厅找到此题。切换为参与者后打开任务即可交付。</p><div class="op-actions">'+link('task/'+id,'查看参与页',true)+link('manage/'+id,'查看任务管理')+'</div>';
+    }
+    return css+'<article class="o7-pub"><div class="op-header"><div><h2>任务内容审核</h2><p>'+esc(statuses[task.status]||task.status)+'</p></div>'+link('board','返回工作台')+'</div>'+
+      block('公开页面预览',rules(task))+block('奖励与处理', (ink.enabled?'<p>来源包　'+esc(pack?.title||'来源包不可用')+' · 本题配置 '+esc(ink.per)+' × '+esc(ink.slots)+' = '+esc(ink.per*ink.slots)+' 墨点</p>':'<p>本题不使用墨点。</p>')+
+        (task.reviewNote?'<p class="op-note">'+esc(task.reviewNote)+'</p>':'')+controls)+'</article>';
+  };
+  function saveDraft(form, submit) {
+    if(!O.role('org')) return;
+    const existing=taskById(form.dataset.task);
+    if(form.dataset.task && (!existing || existing.org!==state().org || !editable(existing)))return;
+    const candidate=formTask(form);
+    if(candidate.noncash.enabled && form.dataset.imagePending==='1') return report(form,{field:'prizeFile',message:'请等待配图读取完成。'});
+    if(submit){
+      const issue=problems(candidate)[0];
+      if(issue) return report(form,issue);
+      if(candidate.noncash.enabled && form.dataset.imageError==='1') return report(form,{field:'prizeFile',message:'请处理配图错误或移除所选文件。'});
+      if(!candidate.components.external)candidate.components.externalUrl='';
+      for(const key of Object.keys(candidate.modules)){
+        if(!candidate.modules[key].enabled)delete candidate.modules[key];
+      }
+      if(!candidate.ink.enabled)candidate.ink={enabled:false,packId:'',per:0,slots:0};
+      if(!candidate.cash.enabled)candidate.cash={enabled:false,total:0,tiers:[],criteria:'',method:''};
+      if(!candidate.noncash.enabled)candidate.noncash={enabled:false,text:'',image:'',criteria:'',method:'',trigger:'quality'};
+    }
+    candidate.id=existing?.id || O.id('task');
+    candidate.createdAt=existing?.createdAt||stamp();
+    candidate.updatedAt=stamp();
+    candidate.reviewNote=existing?.reviewNote||'';
+    candidate.status=submit?'pending':existing?.status||'draft';
+    if(!submit&&!candidate.title)candidate.title='未命名草稿';
+    if(submit)candidate.submittedAt=stamp();
+    if(existing) Object.assign(existing,candidate);
+    else state().tasks.push(candidate);
+    O.save();
+    if(submit) O.go('approve/'+candidate.id);
+    else {
+      form.dataset.task=candidate.id;
+      D.toast?.('草稿已保存');
+      const info=form.querySelector('[data-pub-error]');if(info)info.textContent='已保存，可在「我发布的任务」继续编辑。';
+      if(!String(location.hash).endsWith('/'+candidate.id)) {
+        history.replaceState(null,'','#ops7/publish/'+candidate.id);
+      }
+    }
+  }
+  function review(form, approve) {
+    const task=taskById(form.dataset.task);
+    if(!task || !O.role('operator') || task.status!=='pending')return;
+    const note=String(form.elements.namedItem('reviewNote')?.value||'').trim();
+    if(!approve&&!note) return report(form,{field:'reviewNote',message:'请写明需要组织补充的内容。'});
+    if(approve){
+      const issue=problems(task)[0];
+      if(issue) return report(form,{field:'reviewNote',message:issue.message+' 请写明原因后退回发题组织。'});
+    }
+    task.status=approve?'published':'returned';
+    task.reviewNote=note;
+    task.reviewedAt=stamp();
+    if(approve)task.publishedAt=task.reviewedAt;
+    O.save();
+    O.render();
+    D.toast?.(approve?'审核通过，任务已发布':'已退回发题组织');
+  }
+  O.publishSubmit = function(form) {
+    if(form.dataset.opForm==='pub-task') {saveDraft(form,true);return true;}
+    if(form.dataset.opForm==='pub-review') {review(form,true);return true;}
+    return false;
+  };
+  O.publishAction = function(action, el) {
+    if(!String(action).startsWith('pub-'))return false;
+    const form=el.closest('form')||document.querySelector('[data-op-form="pub-task"]');
+    if(!form) return true;
+    if(action==='pub-return'){review(form,false);return true;}
+    if(!O.role('org'))return true;
+    const task=taskById(form.dataset.task);
+    if(task && (state().org!==task.org || !editable(task)))return true;
+    if(action==='pub-example'){
+      const current=formTask(form);
+      if((current.title||current.brief||current.delivery) && !window.confirm('载入示例会替换当前表单内容。继续吗？'))return true;
+      const article=form.closest('.o7-pub');
+      article.outerHTML=editor(example(task||current));
+      const newForm=document.querySelector('[data-op-form="pub-task"]');
+      refreshMeters(newForm);newForm.querySelector('[name=title]').focus();
+    }else if(action==='pub-save'){saveDraft(form,false);}
+    else if(action==='pub-preview'){
+      const candidate=formTask(form), issue=problems(candidate)[0];
+      const section=form.querySelector('[data-pub-preview]');
+      section.innerHTML='<section class="panel op-section"><h3 tabindex="-1">参与者预览</h3>'+
+        (issue?'<p class="op-note">提审前需处理　'+esc(issue.message)+'</p>':'')+rules(candidate)+'</section>';
+      section.querySelector('h3').focus();section.scrollIntoView?.({block:'start'});
+    }else if(action==='pub-add-tier'){
+      const list=form.querySelector('[data-pub-tier-list]');
+      if(list.children.length>=20){D.toast?.('每题最多配置20个奖项');return true;}
+      list.insertAdjacentHTML('beforeend',tierRow({name:'',count:1,amount:100}));list.lastElementChild.querySelector('input').focus();refreshMeters(form);
+    }else if(action==='pub-remove-tier'){
+      el.closest('[data-pub-tier]')?.remove();refreshMeters(form);
+    }else if(action==='pub-remove-image'){
+      form.elements.namedItem('prizeFile').value='';form.elements.namedItem('prizeImage').value='';form.dataset.imageError='0';form.dataset.imagePending='0';
+      form.querySelector('[data-pub-image-preview]').innerHTML='';form.querySelector('[data-pub-img-error]').textContent='';
+    }
+    return true;
+  };
+  async function loadImage(input,form) {
+    const file=input.files?.[0],error=form.querySelector('[data-pub-img-error]');
+    const preview=form.querySelector('[data-pub-image-preview]');
+    form.dataset.imageError='0';form.dataset.imagePending='1';error.textContent='';
+    if(!file){form.dataset.imagePending='0';return;}
+    try{
+      if(!['image/png','image/jpeg','image/webp'].includes(file.type)||file.size>280*1024)throw Error('请选择 280 KB 以内的 PNG、JPEG 或 WebP 文件。');
+      const data=await new Promise((resolve,reject)=>{
+        const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=()=>reject(Error('图片读取失败，请重新选择。'));reader.readAsDataURL(file);
+      });
+      const image=new Image();image.src=data;await image.decode();
+      if(image.naturalWidth!==640||image.naturalHeight!==360)throw Error('请上传固定尺寸 640 × 360 像素的图片。');
+      if(!form.isConnected||input.files[0]!==file)return;
+      if(!safeImage(data))throw Error('图片格式无效，请重新选择。');
+      form.elements.namedItem('prizeImage').value=data;preview.innerHTML=imagePreview(data);
+    }catch(e){
+      if(!form.isConnected||input.files[0]!==file)return;
+      form.dataset.imageError='1';form.elements.namedItem('prizeImage').value='';
+      preview.innerHTML=button('pub-remove-image','移除所选文件');error.textContent=e.message||'无法读取图片，请重新选择。';
+    }finally{
+      if(input.files[0]===file)form.dataset.imagePending='0';
+    }
+  }
+  document.addEventListener('change',event=>{
+    const input=event.target,form=input.closest?.('form[data-op-form="pub-task"]');
+    if(!form)return;
+    if(input.dataset.pubToggle){
+      const section=form.querySelector('[data-pub-section="'+input.dataset.pubToggle+'"]');
+      if(section)section.hidden=!input.checked;
+    }
+    if(input.name==='prizeFile')loadImage(input,form);
+    refreshMeters(form);
+  });
+  document.addEventListener('input',event=>{
+    const input=event.target,form=input.closest?.('form[data-op-form="pub-task"]');
+    if(!form)return;
+    input.removeAttribute('aria-invalid');
+    if(['slots','per','packId','cashTotal','tierCount','tierAmount'].includes(input.name))refreshMeters(form);
+    const preview=form.querySelector('[data-pub-preview]');
+    if(preview?.children.length)preview.replaceChildren();
+  });
+}());
+
+</script><script>
+(() => {
+  'use strict';
+  const O = window.DY.ops7;
+  const E = O.esc;
+  const state = () => O.store();
+  const taskBy = id => state().tasks.find(item => item.id === id);
+  const entries = t => state().entries.filter(item => item.taskId === t.id);
+  const owner = t => O.role('org') && state().org === t.org;
+  const open = t => ['published', 'closing', 'closed'].includes(t.status);
+  const active = entry => ['enrolled', 'submitted', 'returned'].includes(entry.status);
+  const deadline = t => t.deadline ? new Date(t.deadline.slice(0, 10) + 'T23:59:59.999').getTime() : Infinity;
+  const stamp = () => new Date().toISOString();
+  const shortDate = s => s ? new Date(s).toLocaleString('zh-CN', {hour12: false}) : '';
+  const labels = {enrolled:'已报名，待交付', submitted:'待组织验收', returned:'待补正', approved:'已通过验收', rejected:'未通过', expired:'已结束参与'};
+  const components = t => t.components || {survey:true, result:true};
+  const cashTiers = t => t.cash?.enabled ? t.cash.tiers || [] : [];
+  const isOwnEntry = entry => O.role('user') && entry?.user === state().user;
+  const note = s => O.toast(s);
+  const pre = value => '<p style="white-space:pre-wrap;overflow-wrap:anywhere">' + E(value || '—') + '</p>';
+  const escId = value => E(String(value || ''));
+  const url = value => {try {let link = new URL(value); return ['https:', 'http:'].includes(link.protocol) ? E(link.href) : '';} catch {return '';}};
+  function linkResource(value, label) {
+    const href = url(value);
+    return href ? '<a class="btn btn-secondary" href="'+href+'" target="_blank" rel="noopener noreferrer">'+E(label)+' ↗</a>' : '';
+  }
+  function button(action, label, t, item, primary = false, attr = '') {
+    return '<button type="button" class="btn '+(primary ? 'btn-primary' : 'btn-secondary')+'" data-op="ent-'+action+'" data-task="'+escId(t.id)+'" data-entry="'+escId(item?.id)+'" '+attr+'>'+E(label)+'</button>';
+  }
+  function field(label, name, value, opts = {}) {
+    const type = opts.type || 'text', required = opts.required ? ' required' : '';
+    const content = type === 'area'
+      ? '<textarea rows="'+(opts.rows || 3)+'" name="'+name+'" maxlength="7000" '+required+'>'+E(value || '')+'</textarea>'
+      : '<input type="'+type+'" name="'+name+'" value="'+E(value ?? '')+'" '+(type === 'number'?'min="0" max="100000" step="1"':'maxlength="600"')+required+'>';
+    return '<label class="op-field">'+E(label)+content+'</label>';
+  }
+  const title = (t, status) => '<header class="op-card"><p>'+E(t.org)+' · 轻量任务</p><h1>'+E(t.title)+'</h1><p>'+E(status)+'</p></header>';
+  const pendingRows = t => entries(t).filter(active);
+  const canJoin = t => t.status === 'published' && Date.now() <= deadline(t) &&
+    (!t.ink?.enabled || entries(t).filter(e=>active(e)||e.status==='approved').length < t.ink.slots);
+  const canEdit = (t, e) => t.status !== 'closed' && ['enrolled','returned'].includes(e.status) &&
+    (e.status === 'returned' ? !e.correctBy || Date.now() <= Date.parse(e.correctBy) : Date.now() <= deadline(t));
+  function reload(id, msg) {
+    O.save();
+    O.render();
+    if (id && typeof document !== 'undefined') {
+      const element = document.getElementById(id);
+      if (element) { element.scrollIntoView?.({block:'nearest'}); element.focus?.({preventScroll:true}); }
+    }
+    if(msg) note(msg);
+  }
+  function moduleInfo(t) {
+    const dataset=t.modules?.dataset, tool=t.modules?.tool, skill=t.modules?.skill;
+    let html='';
+    if(dataset?.enabled) html+='<div><h3>数据集 · '+E(dataset.name)+'</h3>'+
+      (dataset.access==='approval'?'<p>申请后访问 · 请联系任务负责人开通权限。</p>':linkResource(dataset.url,'访问公开数据集'))+'</div>';
+    if(tool?.enabled) html+='<div><h3>功能／工具 · '+E(tool.name)+'</h3>'+pre(tool.instructions)+linkResource(tool.url,'打开工具')+'</div>';
+    if(skill?.enabled) html+='<div><h3>辅助评审 Skill · '+E(skill.name)+'</h3><p>版本 '+E(skill.version)+' · '+E(skill.io)+'</p>'+
+      pre(skill.metric)+'<p>由组织按公布标准完成验收。此处登记辅助评审材料。</p></div>';
+    return html;
+  }
+  function taskInfo(t) {
+    const cash = cashTiers(t).map(tier=>E(tier.name)+' · '+E(tier.count)+'名 × '+E(tier.amount)+'元').join(' / ');
+    let parts = [];
+    if (t.ink?.enabled) parts.push('有效完成 '+E(t.ink.per)+' 墨点 · 共 '+E(t.ink.slots)+' 个名额');
+    if (t.cash?.enabled) parts.push(cash+'<br>'+E(t.cash.criteria)+' · '+E(t.cash.method));
+    if (t.noncash?.enabled) {
+      const image = t.noncash.image;
+      const safeImage=typeof image==='string' && /^data:image\/(png|jpeg|webp);base64,[\w+/=]+$/.test(image);
+      parts.push((t.noncash.trigger==='complete'?'有效完成获得 · ':'优质评选获得 · ')+E(t.noncash.text)+'<br>'+E(t.noncash.criteria)+' · '+E(t.noncash.method)+(safeImage?'<br><img style="max-width:min(100%,320px)" alt="非现金奖励" src="'+E(image)+'">':''));
+    }
+    const info=(key,val)=>'<div><h3>'+key+'</h3>'+pre(val)+'</div>';
+    return '<section class="op-card"><h2>任务说明</h2><p>收件截止 '+E(t.deadline||'以组织公告为准')+'。本演示中，退回的反馈自通知起可在48小时内补交。</p>'+info('需求',t.brief)+
+      (t.resource?info('任务说明与材料',t.resource)+linkResource(t.resource,'打开任务资源'):'')+moduleInfo(t)+
+      info('需要交付',t.delivery)+info('有效完成标准',t.acceptance)+
+      (t.quality?info('优质标准',t.quality):'')+'<h3>奖励安排</h3><p>'+ (parts.join('</p><p>') || '本任务未设置奖励')+'</p></section>';
+  }
+  function register(t) {
+    if (!canJoin(t)) return '<section class="op-card">当前没有开放报名名额。</section>';
+    return '<form class="op-card" data-op-form="ent-register" data-task="'+escId(t.id)+'"><h2>个人报名</h2><p>'+E(state().user)+' 将以个人身份提交材料。</p><div class="op-grid">'+
+      field('研究方向','direction','',{required:true})+field('能力或相关经历','skills','',{required:true})+
+      '</div><button class="btn btn-primary" type="submit">报名并领取任务</button></form>';
+  }
+  const EXAMPLES = {
+    A: {branch:'normal', query:'battery remaining useful life prediction', conditions:'发表年份 ≥ 2024，按相关性排序', checked:'10', matched:'8', evidence:'前10项的发表年份：2024、2026、2022、2025、2024、2026、2023、2025、2024、2026。第3及第7项早于阈值。', impact:'需要打开详情页核对年份；相同条件再查，第7项仍出现。建议核对结果列表与原始发表年份。'},
+    B: {branch:'normal', query:'battery remaining useful life prediction', conditions:'2024年及以后，按相关性排序', checked:'', matched:'', evidence:'符合率80%', impact:''},
+    C: {branch:'normal', query:'battery health estimation', conditions:'同词、同排序，比较关闭与开启年份≥2024', checked:'10', matched:'10', evidence:'关闭前10项年份：2021、2023、2024、2021、2024、2026、2022、2023、2025、2026。开启：2024、2025、2024、2026、2024、2025、2024、2026、2024、2025。', impact:'在本次对照中，应排除的旧文献从5条降到0条，减少逐条核对工作。'},
+    D: {branch:'failure', query:'battery health estimation', conditions:'年份≥2024，首次请求及刷新后再次请求', error:'检索页两次显示请求超时，未返回结果。', impact:'无法检查年份。本条提交报错操作记录，供工具负责人排查。'},
+    E: {branch:'normal', query:'', conditions:'', checked:'', matched:'', evidence:'很好用', impact:''}
+  };
+  const examples = {A:'A · 可复核的问题',B:'B · 仅有百分比',C:'C · 正向对照',D:'D · 运行失败',E:'E · 笼统评价'};
+  function samplePicker(t,entry) {
+    return '<div class="op-actions"><label class="op-field">试走示例<select data-entry-sample>'+Object.entries(examples).map(([k,v])=>'<option value="'+k+'">'+E(v)+'</option>').join('')+
+      '</select></label>'+button('sample','填入示例材料',t,entry)+'</div>';
+  }
+  function delivery(t, entry) {
+    const conf=components(t), d={...(entry.status==='returned'?entry.submitted:{}),...(entry.draft||{})}, file=d.file;
+    const failure=d.branch === 'failure';
+    return '<form class="op-card" data-op-form="ent-deliver" data-task="'+escId(t.id)+'" data-entry="'+escId(entry.id)+'" novalidate id="entry-deliver" tabindex="-1"><h2>填写并交付</h2>'+
+      (entry.status==='returned'?'<p role="status"><b>需补充</b> '+E(entry.reason)+' · 请于 '+E(shortDate(entry.correctBy))+' 前补交。</p>':'')+
+      (conf.survey?samplePicker(t,entry)+
+        '<label class="op-field">体验结果<select name="branch"><option value="normal">获得检索结果</option><option value="failure" '+(failure?'selected':'')+'>运行失败或报错</option></select></label>'+
+        '<div class="op-grid">'+field('输入内容／检索词','query',d.query)+field('设置与操作条件','conditions',d.conditions)+'</div>'+
+        '<div data-normal '+(failure?'hidden':'')+'><div class="op-grid">'+field('实际检查条数','checked',d.checked,{type:'number'})+field('符合条件条数','matched',d.matched,{type:'number'})+'</div>'+
+        field('可核对的结果记录（也可提交本题要求的附件）','evidence',d.evidence,{type:'area'})+'</div><div data-failure '+(!failure?'hidden':'')+'>'+
+        field('错误提示、发生条件和重试结果','error',d.error,{type:'area'})+'</div>':'')+
+      (conf.external?'<div><h3>外部表单</h3>'+linkResource(conf.externalUrl,'打开表单')+field('填写后的回执或可核对编号','receipt',d.receipt)+'</div>':'')+
+      (conf.attachment?'<label class="op-field">交付附件（演示支持单个文本、CSV、PDF、PNG、JPEG，最多128 KB）<input type="file" name="attachment" accept=".txt,.csv,.pdf,.png,.jpg,.jpeg"></label><p data-file-state>'+E(file?'已保留 '+file.name:'待上传')+'</p>':'')+
+      (conf.survey || conf.result?field(conf.survey?'实际影响／结果说明':'结果说明或成果链接','impact',d.impact,{type:'area'}):'')+
+      '<p data-entry-error role="alert"></p><div class="op-actions"><button class="btn btn-primary" type="submit">'+(entry.status==='returned'?'重新提交补正':'正式提交')+'</button>'+button('draft','保存草稿',t,entry)+button('withdraw','放弃本次名额',t,entry)+'</div></form>';
+  }
+  const publicPiece = (name, item) => item ? '<p><b>'+name+'</b> '+E(item.name || '')+' · '+(item.status==='paid'?'已登记兑现（演示）':'已获资格，待组织兑现')+'</p>' : '';
+  const hasQuality = t => t.cash?.enabled || (t.noncash?.enabled && t.noncash.trigger!=='complete');
+  const docLabel = e => e.receipt || e.id;
+  function rewards(t,e) {
+    let result = '<p>验收已通过 · '+E(docLabel(e))+'</p>';
+    if (e.inkStatus === 'due') result += button('claim','领取 '+e.inkAmount+' 墨点',t,e,true);
+    if (e.inkStatus === 'paid') result += '<p><strong>'+E(e.inkAmount)+' 墨点已到账（本机模拟）</strong></p><a class="btn btn-secondary" href="https://discovery.intern-ai.org.cn/" rel="noopener noreferrer" target="_blank">去端砚使用 ↗</a>';
+    if (hasQuality(t)) result+='<p>评优进度 · '+(e.cashAward || (e.nonAward && t.noncash.trigger!=='complete')?'已入选':e.nominated?'已提名':'已收件')+'</p>';
+    return result + publicPiece('现金奖励',e.cashAward)+publicPiece('非现金奖励',e.nonAward);
+  }
+  function material(t,e) {
+    if(!e.submitted) return '';
+    const m=e.submitted, c=components(t);
+    const rows=[];
+    if(c.survey) {
+      rows.push(['输入与操作',[m.query,m.conditions].filter(Boolean).join(' / ')]);
+      if(m.branch==='failure') rows.push(['报错与重试',m.error]);
+      else rows.push(['符合数 / 检查数',m.matched+' / '+m.checked],['依据',m.evidence]);
+    }
+    if(c.result||c.survey) rows.push(['实际影响／结果',m.impact]);
+    if(c.external) rows.push(['外部表单回执',m.receipt]);
+    const file=c.attachment && m.file;
+    const href=file && /^data:(text\/plain|text\/csv|application\/pdf|image\/png|image\/jpeg);base64,[\w+/=]+$/.test(file.data||'') ? E(file.data) : '';
+    return rows.map(([label,v])=>'<div><b>'+E(label)+'</b>'+pre(v)+'</div>').join('')+
+      (file?'<p>附件 · '+(href?'<a class="btn btn-text" download="'+E(file.name)+'" href="'+href+'">'+E(file.name)+' ↓</a>':E(file.name))+'</p>':'');
+  }
+  O.renderTask = function(id) {
+    const t=taskBy(id);
+    if(!t||!open(t)) return '<section class="op-card">该任务尚未发布。</section>';
+    const mine=entries(t).find(e=>e.user===state().user);
+    const back='<a class="btn btn-text" href="#ops7/board">返回任务大厅</a>';
+    if(!O.role('user')) return back+title(t,'任务详情 · 参与者视图')+taskInfo(t)+'<section class="op-card">切换到参与者身份后可以报名。'+(owner(t)?' <a class="btn btn-secondary" href="#ops7/manage/'+escId(t.id)+'">管理收件与奖励</a>':'')+'</section>';
+    if(!mine) return back+title(t,t.status==='published'?'开放收集':'已停止收集')+taskInfo(t)+register(t);
+    let panel='<section class="op-card" id="entry-result" tabindex="-1"><h2>'+E(labels[mine.status]||mine.status)+'</h2>';
+    if(mine.status==='approved') panel+=rewards(t,mine);
+    else if(mine.status==='submitted') panel+='<p>回执 '+E(docLabel(mine))+' · 已交给 '+E(t.org)+' 验收。</p>';
+    else if(mine.status==='rejected' || mine.status==='expired') panel+=pre(mine.reason);
+    else panel+='<p>'+E(t.delivery)+'</p><a class="btn btn-secondary" href="https://discovery.intern-ai.org.cn/repo" target="_blank" rel="noopener noreferrer">打开端砚课题空间 ↗</a> '+linkResource(t.resource,'打开任务资源')+moduleInfo(t);
+    panel+='</section>';
+    if(canEdit(t,mine)) panel+=delivery(t,mine);
+    else if(['enrolled','returned'].includes(mine.status)) panel+='<section class="op-card"><p>本次交付期限已过。</p>'+button('withdraw','结束本次参与并释放名额',t,mine)+'</section>';
+    if(mine.submitted) panel+='<details class="op-card"><summary>查看已提交材料 · '+E(docLabel(mine))+'</summary>'+material(t,mine)+'</details>';
+    return back+title(t,'我的参与 · '+state().user)+panel+'<details class="op-card"><summary>查看任务规则、资源和奖励</summary>'+taskInfo(t)+'</details>';
+  };
+  function reviewTools(t,e) {
+    if(e.status==='submitted') return field('验收说明（补正或未通过时必填）','reviewReason','',{type:'area',rows:2})+
+      '<div class="op-actions">'+button('approve','通过验收',t,e,true)+button('return','退回补正',t,e)+button('reject','未通过',t,e)+'</div>';
+    if(['enrolled','returned'].includes(e.status)) {
+      const end=e.status==='returned'?Date.parse(e.correctBy):deadline(t);
+      return Date.now()>end?button('expire','结束已逾期的参与记录',t,e):'<p>等待参与者交付。'+(e.correctBy?'补正截至 '+E(shortDate(e.correctBy)):'')+'</p>';
+    }
+    if(e.status!=='approved') return pre(e.reason);
+    let html=e.inkStatus?'<p>墨点 · '+E(e.inkAmount)+' · '+(e.inkStatus==='paid'?'模拟到账':'待参与者领取')+'</p>':'<p>已记录有效完成。</p>';
+    html+=publicPiece('现金',e.cashAward)+publicPiece('非现金',e.nonAward);
+    if([e.cashAward,e.nonAward].some(a=>a && a.status!=='paid')){
+      html+=field('兑现凭证或说明（演示）','payoutNote','');
+      if(e.cashAward?.status==='due') html+=button('cash-paid','登记现金已兑现',t,e);
+      if(e.nonAward?.status==='due') html+=button('non-paid','登记非现金已兑现',t,e);
+    }
+    if(!hasQuality(t)) return html;
+    if(!e.nominated) return html+field('推荐依据','nominationReason','',{type:'area',rows:2})+button('nominate','提名优质反馈',t,e);
+    html+='<p>已提名 · '+E(e.nominationReason)+'</p>';
+    if(t.status!=='closed') return html+'<p>结算任务后，对照全部候选确认获奖名单。</p>';
+    if(t.cash?.enabled && !e.cashAward) {
+      const tiers=cashTiers(t), options=tiers.map((tier,idx)=>{
+        const left=tier.count-entries(t).filter(x=>x.cashAward?.index===idx).length;
+        return '<option value="'+idx+'" '+(left<=0?'disabled':'')+'>'+E(tier.name)+' · '+E(tier.amount)+'元 · 剩余 '+Math.max(left,0)+' 名</option>';
+      }).join('');
+      html+='<label class="op-field">现金奖项<select name="tier">'+options+'</select></label>'+button('cash','确认入选现金奖',t,e);
+    }
+    if(t.noncash?.enabled && t.noncash.trigger!=='complete' && !e.nonAward) html+=button('non','确认入选非现金奖',t,e);
+    return html;
+  }
+  function entryRow(t,e) {
+    const changes=(e.history||[]).map(v=>'<li>'+E(shortDate(v.at))+' · '+E(v.text)+'</li>').join('');
+    return '<article class="op-card" id="entry-'+escId(e.id)+'" data-review="'+escId(e.id)+'" tabindex="-1"><h3>'+E(e.user)+' · '+E(labels[e.status]||e.status)+'</h3>'+
+      '<small>'+E(docLabel(e))+' · '+E(e.direction)+' · '+E(e.skills)+'</small>'+
+      (e.submitted?'<details '+(e.status==='submitted'?'open':'')+'><summary>查看正式交付</summary>'+material(t,e)+'</details>':'')+
+      reviewTools(t,e)+(changes?'<details><summary>处理记录</summary><ul>'+changes+'</ul></details>':'')+'</article>';
+  }
+  let filter={taskId:'',value:'all'};
+  const filterLabels={all:'全部',submitted:'待验收',returned:'待补正',approved:'已通过',nominated:'优质候选',award:'获奖记录'};
+  function visible(e,key) {
+    if(key==='all') return true;
+    if(key==='nominated') return Boolean(e.nominated);
+    if(key==='award') return Boolean(e.cashAward||e.nonAward);
+    return e.status===key;
+  }
+  O.renderManage = function(id) {
+    const t=taskBy(id);
+    if(!t || !owner(t)) return '<section class="op-card">切换为发题组织后可管理本组织的任务。</section>';
+    if(!open(t)) return '<section class="op-card">任务审核通过并发布后开放收件。</section>';
+    const all=entries(t), b=O.taskBudget(t.id), count=pred=>all.filter(pred).length;
+    const openCount=pendingRows(t).length;
+    const tools=t.status==='published'?button('stop','停止新增报名',t):t.status==='closing'?button('settle','结算任务并释放余量',t,null,true):'';
+    let stats='<section class="op-card" tabindex="-1" id="ent-budget"><h2>收件与结算</h2><p>已报名 '+all.length+' 人 · 待验收 '+count(e=>e.status==='submitted')+' 份 · 有效完成 '+count(e=>e.status==='approved')+' 人 · 优质候选 '+count(e=>e.nominated)+' 人</p>';
+    if(t.ink?.enabled) stats+='<p>墨点包 '+E(t.ink.packId)+' · 本题分配 '+E(b.allocated)+' · 剩余预留 '+E(b.reserved)+' · 待到账 '+E(b.due)+' · 已到账 '+E(b.paid)+' · 已释放 '+E(b.released)+'</p>';
+    stats+='<p>'+({published:'开放收集',closing:'已停止新增报名，在途参与 '+openCount+' 人。完成验收、补正或放弃后可结算。',closed:'任务已结算。已取得资格的参与者仍可领取墨点，组织可继续办理奖项兑现。'}[t.status])+'</p>'+tools+'</section>';
+    const current=filter.taskId===id?filter.value:'all';
+    const eligible=all.filter(e=>visible(e,current));
+    const sorted=eligible.slice().sort((a,b)=>(b.status==='submitted')-(a.status==='submitted'));
+    return '<a class="btn btn-text" href="#ops7/board">返回任务大厅</a>'+title(t,'我发布的任务')+stats+
+      '<section class="op-card"><h2>验收依据</h2>'+pre(t.acceptance)+(t.quality?'<h3>评优依据</h3>'+pre(t.quality):'')+moduleInfo(t)+'</section>'+
+      '<section class="op-card" id="ent-inbox" tabindex="-1"><h2>收件与奖励名单</h2><div class="op-actions">'+
+      Object.entries(filterLabels).map(([k,v])=>button('filter',v+' '+count(e=>visible(e,k)),t,null,k===current,'data-filter="'+k+'"')).join('')+
+      '</div></section>'+(sorted.length?sorted.map(e=>entryRow(t,e)).join(''):'<section class="op-card"><p>此列表暂无参与记录。</p></section>');
+  };
+  function history(e,text) { (e.history ||= []).push({at:stamp(),text}); }
+  function values(form) {
+    const out={};
+    for(const input of form.querySelectorAll('[name]')) {
+      if(input.type!=='file') out[input.name]=String(input.value || '').trim();
+    }
+    return out;
+  }
+  function errorOn(form,msg,name) {
+    const alert=form.querySelector('[data-entry-error]');
+    if(alert) alert.textContent=msg;
+    if(name) form.elements.namedItem(name)?.focus();
+    note(msg);
+    return true;
+  }
+  function validateDelivery(t, draft) {
+    const c=components(t);
+    if(c.survey) {
+      if(!draft.query) return ['请补充本次实际输入或检索词。','query'];
+      if(!draft.conditions) return ['请补充操作条件或筛选设置。','conditions'];
+      if(draft.branch==='failure') {
+        if(!draft.error) return ['请补充错误提示、发生步骤和重试结果。','error'];
+      } else {
+        if(!/^\d{1,6}$/.test(draft.checked) || +draft.checked>100000) return ['请填写实际检查条数。','checked'];
+        if(!/^\d{1,6}$/.test(draft.matched) || +draft.matched>+draft.checked) return ['请填写符合条数，不能超过实际检查数。','matched'];
+        if(!draft.evidence && !(c.attachment && draft.file)) return ['请留下可核对的结果记录或证据。','evidence'];
+      }
+    }
+    if(c.attachment && !draft.file) return ['请选择并加载本题所需附件。','attachment'];
+    if(c.external && !draft.receipt) return ['请填写外部问卷提交后的回执或编号。','receipt'];
+    if((c.survey || c.result) && !draft.impact) return ['请说明本次结果对实际工作的影响。','impact'];
+    return null;
+  }
+  function validRecord(t, draft) {
+    const c=components(t), out={};
+    if(c.survey) {
+      Object.assign(out,{branch:draft.branch==='failure'?'failure':'normal',query:draft.query,conditions:draft.conditions});
+      if(out.branch==='failure') out.error=draft.error;
+      else Object.assign(out,{checked:draft.checked,matched:draft.matched,evidence:draft.evidence || ''});
+    }
+    if(c.attachment) out.file=draft.file;
+    if(c.external) out.receipt=draft.receipt;
+    if(c.survey || c.result) out.impact=draft.impact;
+    return out;
+  }
+  O.entrySubmit = function(form) {
+    if(!form?.dataset.opForm?.startsWith('ent-')) return false;
+    const t=taskBy(form.dataset.task);
+    if(!t || !O.role('user')) {note('请切换到参与者身份。'); return true;}
+    const data=values(form), action=form.dataset.opForm;
+    if(action==='ent-register') {
+      if(entries(t).some(e=>e.user===state().user) || !canJoin(t)) {note('本次名额不可领取。');return true;}
+      if(!data.direction || !data.skills) return errorOn(form,'请完善研究方向和能力说明。',!data.direction?'direction':'skills');
+      const e={id:O.id('entry'),taskId:t.id,user:state().user,status:'enrolled',direction:data.direction,skills:data.skills,createdAt:stamp(),draft:{},history:[]};
+      history(e,'个人报名成功');state().entries.push(e);reload('entry-deliver','报名成功，可以开始体验和交付。');return true;
+    }
+    const e=state().entries.find(x=>x.id===form.dataset.entry && x.taskId===t.id);
+    if(!isOwnEntry(e) || !canEdit(t,e)) {note('本次参与当前不能提交。');return true;}
+    if(action==='ent-deliver') {
+      if(form.dataset.fileLoading==='yes') return errorOn(form,'附件正在读取，请稍后提交。','attachment');
+      e.draft={...(e.status==='returned'?e.submitted:{}),...e.draft,...data};
+      const error=validateDelivery(t,e.draft);
+      if(error) { O.save(); return errorOn(form,...error); }
+      e.receipt ||= 'DY-'+e.id;
+      e.submitted=validRecord(t,e.draft);e.draft={};
+      e.submittedAt=stamp();history(e,e.status==='returned'?'已补交，沿用原回执':'正式提交，进入组织验收');
+      e.status='submitted';e.reason='';reload('entry-result','材料已收件，等待组织验收。');return true;
+    }
+    return false;
+  };
+  function reviewAction(action,t,e,b) {
+    const card=b.closest('[data-review]');
+    const val=(name)=>String(card?.querySelector('[name="'+name+'"]')?.value||'').trim();
+    if(['approve','return','reject'].includes(action)) {
+      if(e.status!=='submitted') return false;
+      const reason=val('reviewReason');
+      if(action!=='approve' && !reason) {note('请具体说明缺项或未通过的依据。');card?.querySelector('[name="reviewReason"]')?.focus();return false;}
+      if(action==='approve') {
+        if(t.ink?.enabled && O.taskBudget(t.id).reserved < +t.ink.per) {note('本题预留不足，请核对组织墨点包。');return false;}
+        e.status='approved';e.approvedAt=stamp();
+        if(t.ink?.enabled) {e.inkStatus='due';e.inkAmount=+t.ink.per;e.packId=t.ink.packId;}
+        if(t.noncash?.enabled && t.noncash.trigger==='complete') e.nonAward={name:t.noncash.text,status:'due',at:stamp(),trigger:'complete'};
+        history(e,'组织通过验收'+(reason?' · '+reason:''));
+      } else {
+        e.status=action==='return'?'returned':'rejected';e.reason=reason;
+        if(action==='return') e.correctBy=new Date(Date.now()+48*3600000).toISOString();
+        history(e,labels[e.status]+' · '+reason);
+      }
+      return true;
+    }
+    if(action==='expire') {
+      const end=e.status==='returned'?Date.parse(e.correctBy):deadline(t);
+      if(!['enrolled','returned'].includes(e.status)||!(Date.now()>end)) return false;
+      e.status='expired';e.reason='交付或补正期限已过。';history(e,e.reason);return true;
+    }
+    if(e.status!=='approved') return false;
+    if(action==='cash-paid'||action==='non-paid') {
+      const award=action==='cash-paid'?e.cashAward:e.nonAward;
+      if(!award || award.status!=='due') return false;
+      const proof=val('payoutNote');
+      if(!proof) {note('请填写本次兑现记录，演示中仅使用虚构凭据。');card?.querySelector('[name="payoutNote"]')?.focus();return false;}
+      Object.assign(award,{status:'paid',proof,paidAt:stamp()});history(e,'组织登记兑现 · '+proof);return true;
+    }
+    if(action==='nominate') {
+      if(e.nominated) return false;
+      if(!hasQuality(t)) return false;
+      const reason=val('nominationReason');
+      if(!reason) {note('请填写可核对的推荐依据。');card?.querySelector('[name="nominationReason"]')?.focus();return false;}
+      e.nominated=true;e.nominationReason=reason;history(e,'组织提名优质 · '+reason);return true;
+    }
+    if(!e.nominated || t.status!=='closed') return false;
+    if(action==='cash' && t.cash?.enabled && !e.cashAward) {
+      const str=val('tier');if(!str) {note('现金奖名额已满。');return false;}
+      const index=Number(str), tier=cashTiers(t)[index];
+      if(!tier || entries(t).filter(x=>x.cashAward?.index===index).length>=tier.count) {note('该奖项名额已满。');return false;}
+      e.cashAward={index,name:tier.name+' · '+tier.amount+'元',amount:tier.amount,status:'due',at:stamp()};
+      history(e,'确认现金奖 · '+e.cashAward.name);return true;
+    }
+    if(action==='non' && t.noncash?.enabled && t.noncash.trigger!=='complete' && !e.nonAward) {
+      e.nonAward={name:t.noncash.text,status:'due',at:stamp()};history(e,'确认非现金奖励 · '+e.nonAward.name);return true;
+    }
+    return false;
+  }
+  O.entryAction = function(raw,b) {
+    if(!String(raw).startsWith('ent-')) return false;
+    const action=raw.slice(4), t=taskBy(b.dataset.task);
+    if(!t||!open(t)) return true;
+    const e=entries(t).find(x=>x.id===b.dataset.entry);
+    if(['claim','draft','sample','withdraw'].includes(action)) {
+      if(!isOwnEntry(e)) {note('请使用本人的参与者身份。');return true;}
+      if(action==='claim') {
+        if(e.status!=='approved'||e.inkStatus!=='due'||e.packId!==t.ink?.packId) {note('当前没有可领取的墨点。');return true;}
+        e.inkStatus='paid'; e.inkPaidAt=stamp();e.inkReceipt=O.id('ink');
+        history(e,'墨点模拟到账 · '+e.inkReceipt);reload('entry-result','模拟墨点已到账。');return true;
+      }
+      if(action==='withdraw') {
+        if(!['enrolled','returned'].includes(e.status)) return true;
+        if(!window.confirm('确定放弃本题名额？本次参与将结束，已形成的历史记录会保留。')) return true;
+        e.status='expired';e.reason='参与者主动放弃。';history(e,e.reason);reload('entry-result','已结束参与。');return true;
+      }
+      if(!canEdit(t,e)) return true;
+      const f=b.closest('form');
+      if(f?.dataset.fileLoading==='yes') {note('请等待附件读取完成。');return true;}
+      if(action==='sample') {
+        const code=f?.querySelector('[data-entry-sample]')?.value;
+        if(EXAMPLES[code]) {
+          const current={...e.draft,...values(f)};
+          const overwrite=Object.keys(current).some(k=>['query','conditions','checked','matched','evidence','error','impact'].includes(k) && current[k]);
+          if(overwrite && !window.confirm('用所选示例替换当前体验问卷字段？附件和回执继续保留。')) return true;
+          e.draft={...current,query:'',conditions:'',checked:'',matched:'',evidence:'',error:'',impact:'',...EXAMPLES[code]};
+          reload('entry-deliver','已填入草稿，仍需检查并正式提交。');
+        }
+      } else if(f) {e.draft={...e.draft,...values(f)};O.save();note('已保存交付草稿。');}
+      return true;
+    }
+    if(!owner(t)) {note('请切换到本任务发题组织。');return true;}
+    if(action==='filter'){filter={taskId:t.id,value:b.dataset.filter};reload('ent-inbox');return true;}
+    if(action==='stop' && t.status==='published') {
+      if(!window.confirm('确认停止新增报名？已报名者仍可按规则提交、补正和领取。')) return true;
+      t.status='closing';reload('ent-budget','已停止新增报名。');return true;
+    }
+    if(action==='settle' && t.status==='closing'){
+      if(pendingRows(t).length) {note('仍有已报名、待补正或待验收的参与者，请先处理在途记录。');return true;}
+      if(!window.confirm('确认结算并将尚未形成资格的预留额度退回原包？已经取得的墨点资格继续保留。')) return true;
+      t.status='closed';t.settledAt=stamp();reload('ent-budget','已结算，剩余额度归回原包。');return true;
+    }
+    if(e && reviewAction(action,t,e,b)) {
+      if(!visible(e,filter.value)) filter={taskId:t.id,value:'all'};
+      reload('entry-'+e.id,'已保存处理记录。');
+    }
+    return true;
+  };
+  // Preserve a participant's draft when switching among demonstration roles.
+  function editableForm(event) {
+    const input=event.target;
+    const form=input?.closest?.('form[data-op-form="ent-deliver"]');
+    if(!form||!O.role('user')) return null;
+    const t=taskBy(form.dataset.task);
+    const e=t && entries(t).find(item=>item.id===form.dataset.entry);
+    return e && isOwnEntry(e) && canEdit(t,e) ? {input,form,e} : null;
+  }
+  document.addEventListener('input', event=>{
+    const ctx=editableForm(event);
+    if(!ctx || !ctx.input.name || ctx.input.type==='file') return;
+    ctx.e.draft ||= {};
+    ctx.e.draft[ctx.input.name]=ctx.input.value;
+    const alert=ctx.form.querySelector('[data-entry-error]');
+    if(alert) alert.textContent='';
+    O.save();
+  });
+  const mimeByExt={txt:'text/plain', csv:'text/csv', pdf:'application/pdf',png:'image/png',jpg:'image/jpeg',jpeg:'image/jpeg'};
+  document.addEventListener('change',event=>{
+    const ctx=editableForm(event);
+    if(!ctx) return;
+    const {input,form,e}=ctx;
+    if(input.name==='branch') {
+      const failure=input.value==='failure';
+      form.querySelector('[data-normal]').hidden=failure;
+      form.querySelector('[data-failure]').hidden=!failure;
+      e.draft ||= {}; e.draft.branch=input.value; O.save();
+      return;
+    }
+    if(input.name!=='attachment') return;
+    const file=input.files?.[0], info=form.querySelector('[data-file-state]');
+    if(!file) return;
+    const ext=file.name.split('.').pop().toLowerCase(), mime=mimeByExt[ext];
+    const token=O.id('file'); form.dataset.fileToken=token; form.dataset.fileLoading='no';
+    if(!mime||!file.size||file.size>128*1024) {
+      input.value=''; info.textContent='文件未保存。请选择支持的格式，大小在1字节到128 KB之间。';
+      errorOn(form,info.textContent,'attachment');return;
+    }
+    const reader=new FileReader();
+    form.dataset.fileLoading='yes';info.textContent='正在读取文件…';
+    reader.onload=()=>{
+      if(form.dataset.fileToken!==token) return;
+      form.dataset.fileLoading='no';
+      if(!isOwnEntry(e) || !['enrolled','returned'].includes(e.status)) return;
+      const data=String(reader.result||'').split(',')[1];
+      if(!data) {info.textContent='读取失败，请重新选择文件。';return;}
+      e.draft ||= {}; e.draft.file={name:file.name,size:file.size,data:'data:'+mime+';base64,'+data};
+      info.textContent='已保存到本机 · '+file.name; O.save();
+    };
+    reader.onerror=()=>{
+      if(form.dataset.fileToken!==token) return;
+      form.dataset.fileLoading='no';input.value='';info.textContent='读取失败，请重新选择文件。';
+    };
+    reader.readAsDataURL(file);
+  });
 })();
 
 </script></body></html>
