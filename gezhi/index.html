@@ -560,11 +560,89 @@ html body {
         icon: sk, art: "publication"
     }
 ],wW=[["模型额度","单个重点课题拟最高支持 100 亿 Token，按阶段核定。"],["模型调用","提供书生 Sage 等十余种国产旗舰大模型。"],["科研平台","借助书生·端砚开展数据分析与计算实验。"],["专项算力","按课题计算需求申请 GPU 卡时。"]],TW=[["简述研究课题","在线说明正在开展的研究、所需支持与预期产出。首次申请无需提交原始数据或完整数据包。"],["确定合作方式","与实验室团队按研究需要明确合作方向（研究启航、协同攻关或战略共建），对齐技术路线与分工。"],["按阶段核定资源并推进验证","结合研究进展按阶段核定模型额度、端砚工具与专项 GPU 卡时，推进实验验证与成果沉淀。"]],NW="_page_sje4q_5",MW="_shell_sje4q_14",IW="_header_sje4q_20",OW="_headerBar_sje4q_28",zW="_brand_sje4q_36",AW="_desktopNav_sje4q_37",_W="_desktopActions_sje4q_38",BW="_mobileActions_sje4q_39",PW="_contact_sje4q_40",DW="_mobileNav_sje4q_64",HW="_footer_sje4q_65",LW="_hero_sje4q_75",jW="_heroGrid_sje4q_83",FW="_heroCopy_sje4q_91",VW="_sectionHeading_sje4q_97",qW="_metricValue_sje4q_98",KW="_heroLead_sje4q_109",UW="_actions_sje4q_114",kW="_illustration_sje4q_122",GW="_metrics_sje4q_129",WW="_metric_sje4q_98",XW="_sections_sje4q_150",YW="_threeColumns_sje4q_175",QW="_resourceDetails_sje4q_176",ZW="_card_sje4q_189",JW="_cardTitle_sje4q_200",eX="_cardBody_sje4q_206",tX="_details_sje4q_212",nX="_formStack_sje4q_220",oX="_tableRegion_sje4q_224",rX="_comparisonTable_sje4q_229",aX="_steps_sje4q_233",lX="_floating_sje4q_253",iX="_footerGrid_sje4q_267",sX="_footerGroup_sje4q_273",cX="_legal_sje4q_299",uX="_fullWidth_sje4q_314",dX="_supports_sje4q_318",fX="_cardIcon_sje4q_382",mX="_resourceFeature_sje4q_388",pX="_resourceIntro_sje4q_395",gX="_resourceStats_sje4q_402",hX="_directionNumber_sje4q_430",Et={page:NW,shell:MW,header:IW,headerBar:OW,brand:zW,desktopNav:AW,desktopActions:_W,mobileActions:BW,contact:PW,mobileNav:DW,footer:HW,hero:LW,heroGrid:jW,heroCopy:FW,sectionHeading:VW,metricValue:qW,heroLead:KW,actions:UW,illustration:kW,metrics:GW,metric:WW,sections:XW,threeColumns:YW,resourceDetails:QW,card:ZW,cardTitle:JW,cardBody:eX,details:tX,formStack:nX,tableRegion:oX,comparisonTable:rX,steps:aX,floating:lX,footerGrid:iX,footerGroup:sX,legal:cX,fullWidth:uX,supports:dX,cardIcon:fX,resourceFeature:mX,resourceIntro:pX,resourceStats:gX,directionNumber:hX},bX=Pr.map(({name,mode})=>({value:name,label:name+"｜"+mode})),nI=["模型额度（Token）","书生·端砚科研工具","专项 GPU 卡时","与实验室团队联合研究","产业项目对接与联合攻关","“攀登100”访问学者计划","专家双聘（长期共建项目）","其他"],bT=[],disciplineOptions="数学、统计学、物理学、化学、天文学、地球科学、大气与海洋科学、生物学、生态学、计算机科学与人工智能、电子与信息工程、自动化与控制、力学、机械工程、材料科学与工程、化学工程、能源与动力工程、电气工程、土木与建筑、水利与交通工程、环境科学与工程、航空航天、农学、医学、药学、公共卫生、心理学、哲学、经济学、法学、政治学、社会学、教育学、文学、历史学、管理学、艺术学、军事学、交叉学科、其他".split("、").map(value=>({value,label:value})),
-Df={discipline:{label:"学科分类"},project:{label:"课题名称"},contact:{label:"联系人姓名"},phone:{label:"手机号码"},unit:{label:"所在单位或课题组"},research:{label:"正在开展的研究",missing:"请简述正在开展的研究。"},output:{label:"预期产出",missing:"请填写预期产出。"},email:{label:"联系邮箱",missing:"请填写联系邮箱。"}},yT={project:"",discipline:"",research:"",other:"",output:"",contact:"",phone:"",unit:"",email:""};function yX({open:e,direction:t,onDirectionChange:o,onClose:r}){const[l,s]=u.useState(bT),[c,f]=u.useState(yT),[m,g]=u.useState({}),[p,b]=u.useState(),[y,S]=u.useState(),x=u.useRef(null),C=u.useRef(null);u.useEffect(()=>{e&&b(void 0)},[e]),u.useEffect(()=>{var N;p&&((N=x.current)==null||N.focus())},[p]),u.useEffect(()=>{var N,O;!p&&y&&((O=(N=C.current)==null?void 0:N.elements.namedItem(y))==null||O.focus(),S(void 0))},[y,p]);function $(N,O){f(M=>({...M,[N]:O})),g(M=>({...M,[N]:void 0}))}function E(N){N.preventDefault();const O=Object.fromEntries(Object.entries(c).map(([k,v])=>[k,v.trim()])),M=N.currentTarget.elements.namedItem("email"),I={direction:t?void 0:"请选择合作意向。",project:O.project?void 0:"请填写课题名称。",discipline:O.discipline?void 0:"请选择学科分类。",supports:l.length?void 0:"请选择所需支持。",contact:O.contact?void 0:"请填写联系人姓名。",phone:!O.phone?"请填写手机号码。":/^(?:1[3-9]\d{9}|\+[1-9]\d{6,14})$/.test(O.phone.replace(/[\s()-]/g,""))?void 0:"请填写 11 位大陆手机号，或以 +国家区号 开头的国际号码。",unit:O.unit?void 0:"请填写所在单位或课题组。",research:O.research?void 0:Df.research.missing,output:O.output?void 0:Df.output.missing,email:O.email?M.validity.typeMismatch?"请输入有效的邮箱地址。":void 0:Df.email.missing};g(I);const B=Object.keys(I).find(P=>I[P]);if(B){S(B);return}b({...O,direction:t,supports:l.map(v=>v==="其他"&&O.other?"其他："+O.other:v)})}function w(N){return{id:`application-${N}`,name:N,value:c[N],required:!0,"aria-describedby":m[N]?`application-${N}-error`:void 0,"aria-invalid":!!m[N],status:m[N]?"error":void 0,onChange:O=>$(N,O.target.value)}}function T(N){return{label:Df[N].label,required:!0,htmlFor:`application-${N}`,errorId:`application-${N}-error`,error:m[N]}}return re.jsx($k,{title:"填写合作申请",chrome:"sectioned",open:e,onCancel:r,width:"var(--layout-breakpoint-sm)",closable:{"aria-label":"关闭弹窗"},children:p?re.jsxs("div",{className:Et.formStack,children:[re.jsx("h3",{className:Et.cardTitle,ref:x,tabIndex:-1,children:"核对合作申请信息"}),re.jsx(oN,{type:"info",title:"申请尚未提交。填写内容仅保留在当前页面，刷新或离开后将清除。"}),re.jsxs("dl",{className:Et.formStack,children:[re.jsxs("div",{children:[...["project","discipline","contact","phone","unit"].flatMap(k=>[re.jsx("dt",{children:Df[k].label},k),re.jsx("dd",{children:p[k]},k+"-v")]),re.jsx("dt",{children:"意向合作模式"}),re.jsx("dd",{children:bX.find(item=>item.value===p.direction).label})]}),re.jsxs("div",{children:[re.jsx("dt",{children:"所需支持"}),re.jsx("dd",{children:p.supports.join("、")||"未指定"})]}),re.jsxs("div",{children:[re.jsx("dt",{children:"预期产出"}),re.jsx("dd",{children:p.output})]}),re.jsxs("div",{children:[re.jsx("dt",{children:"联系邮箱"}),re.jsx("dd",{children:p.email})]}),re.jsxs("div",{children:[re.jsx("dt",{children:"正在开展的研究"}),re.jsx("dd",{children:p.research})]})]}),re.jsxs(cT,{children:[re.jsx(Ko,{onClick:()=>b(void 0),children:"返回修改"}),re.jsx(Ko,{variant:"primary",onClick:r,children:"关闭"})]})]}):re.jsxs("form",{className:Et.formStack,ref:C,onSubmit:E,noValidate:!0,children:[re.jsx("p",{children:"请简述正在开展的研究、所需支持与预期产出。首次申请无需提交原始数据。"}),re.jsx(Yc,{label:"意向合作模式",required:!0,error:m.direction,htmlFor:"application-direction",children:re.jsx(xi,{id:"application-direction",className:Et.fullWidth,placeholder:"请选择合作模式",value:t,onChange:v=>{o(v);g(q=>({...q,direction:void 0}))},options:bX})}),re.jsx(Yc,{...T("project"),children:re.jsx(Fb,{...w("project"),placeholder:"可填写暂定名称"})}),re.jsx(Yc,{...T("discipline"),children:re.jsx(xi,{
-  id:"application-discipline",className:Et.fullWidth,placeholder:"请选择或搜索学科",
-  showSearch:true,options:disciplineOptions,value:c.discipline||undefined,
-  onChange:value=>$("discipline",value),status:m.discipline?"error":undefined
-})}),re.jsx(Yc,{...T("research"),children:re.jsx(Fb.TextArea,{...w("research"),rows:3,placeholder:"简述科学问题、研究背景或已有科学假设"})}),re.jsx(Yc,{label:"所需支持",required:!0,error:m.supports,hint:"可多选",group:!0,children:re.jsx(bi.Group,{className:Et.supports,options:nI,value:l,onChange:v=>{s(v);g(q=>({...q,supports:void 0}))}})}),l.includes("其他")&&re.jsx(Yc,{label:"其他支持（选填）",htmlFor:"application-other",children:re.jsx(Fb,{id:"application-other",value:c.other,onChange:e=>$("other",e.target.value)})}),re.jsx(Yc,{...T("output"),children:re.jsx(Fb,{...w("output"),placeholder:"例如，初步验证假设、构建可复用工具或联合发布成果"})}),re.jsx(Yc,{...T("contact"),children:re.jsx(Fb,{...w("contact"),placeholder:"请填写姓名"})}),re.jsx(Yc,{...T("phone"),children:re.jsx(Fb,{...w("phone"),type:"tel",inputMode:"tel",autoComplete:"tel",placeholder:"大陆手机号，或 +国家区号及号码"})}),re.jsx(Yc,{...T("unit"),children:re.jsx(Fb,{...w("unit"),placeholder:"独立研究者可填“独立研究者”"})}),re.jsx(Yc,{...T("email"),children:re.jsx(Fb,{...w("email"),type:"email",autoComplete:"email",placeholder:"name@institution.edu.cn"})}),re.jsxs(cT,{children:[re.jsx(Ko,{onClick:r,children:"取消"}),re.jsx(Ko,{variant:"primary",htmlType:"submit",children:"核对申请信息"})]})]})})}const Ma={target:"_blank",rel:"noopener noreferrer"};function vT({theme:e}){return re.jsxs("a",{href:"#top",className:Et.brand,children:[re.jsx("img",{src:e==="dark"?SW:vW,alt:""}),"书生·端砚"]})}function Hf({title:e,subtitle:t}){return re.jsxs("div",{className:Et.sectionHeading,children:[re.jsx("h2",{children:e}),t&&re.jsx("p",{children:t})]})}function ru({title:e,children:t,action:o,icon:r,number:l}){return re.jsxs("article",{className:Et.card,children:[l&&re.jsx("span",{className:Et.directionNumber,"aria-hidden":"true",children:l}),re.jsxs("h3",{className:Et.cardTitle,children:[r&&re.jsx("span",{className:Et.cardIcon,"aria-hidden":"true",children:r}),e]}),re.jsx("div",{className:Et.cardBody,children:t}),o&&re.jsx("div",{children:o})]})}function vX(){return re.jsx("div",{className:Et.threeColumns,children:Pr.map((s,c)=>re.jsxs(ru,{title:bX[c].label,number:String(c+1).padStart(2,"0"),children:[re.jsxs("dl",{className:Et.details,children:[re.jsxs("div",{children:[re.jsx("dt",{children:"适合课题"}),re.jsx("dd",{children:s.goal})]}),re.jsxs("div",{children:[re.jsx("dt",{children:"合作方式"}),re.jsx("dd",{children:s.approach})]}),s.extra&&re.jsxs("div",{children:[re.jsx("dt",{children:"合作机会"}),re.jsx("dd",{children:s.extra})]})]})]},s.name))})}function SX(){const[e,t]=u.useState("light"),[o,r]=u.useState(!1),[l,s]=u.useState(!1),[c,f]=u.useState(!1),[m,g]=u.useState();u.useEffect(()=>{document.documentElement.dataset.theme=e},[e]),u.useEffect(()=>{const resources = document.getElementById("resources");
+Df={discipline:{label:"学科分类"},project:{label:"课题名称"},contact:{label:"联系人姓名"},phone:{label:"手机号码"},unit:{label:"所在单位或课题组"},research:{label:"正在开展的研究",missing:"请简述正在开展的研究。"},output:{label:"预期产出",missing:"请填写预期产出。"},email:{label:"联系邮箱",missing:"请填写联系邮箱。"}},yT={project:"",discipline:"",research:"",other:"",output:"",contact:"",phone:"",unit:"",email:""};function yX({open,direction,onDirectionChange,onClose}){
+ const [values,setValues]=u.useState({}),[errors,setErrors]=u.useState({}),[review,setReview]=u.useState(null);
+ const title=u.useRef(null),form=u.useRef(null);
+ const mode=bX.findIndex(m=>m.value===direction),joint=mode===1,strategic=mode===2;
+ const hints=["使用模型、工具与算力，自主验证设想。","与实验室团队共同设计实验、验证方法。","代表所在机构，推动多方长期合作。"];
+ const support=[...nI.slice(0,3),...(mode>0?[...nI.slice(3,6),"AI4S 攀登者行动计划"]:[]),...(strategic?[nI[6],"联合申报专项","联合实验室建设"]:[]),"其他"];
+ const choices=(values.supports||[]).filter(x=>support.includes(x));
+ const fields=[];
+ function add(key,label,placeholder="",kind="text",options){fields.push({key,label,placeholder,kind,options,required:!["links","other"].includes(key)})}
+ if(strategic)add("topic","拟合作方向","简述拟共同推进的研究方向");
+ else add("project","课题名称","可填写暂定名称");
+ add("discipline","学科分类","","select");
+ if(strategic){
+  add("institution","单位及团队介绍","简述单位背景、核心团队和研究积累","area");
+  add("goals","合作背景与目标","希望共同解决什么问题？为什么需要多方长期合作？","area");
+  add("resources","可投入资源","","check",["科研人员","科研数据","算力","经费","实验设施","产业应用场景","其他"]);
+ }else{
+  add("research","研究内容","简述科学问题、研究背景或已有科学假设","area");
+  if(joint){
+   add("basis","团队及研究基础","简述团队研究方向、已有成果、数据及实验条件","area");
+   add("challenge","拟联合攻关的问题","研究遇到了什么瓶颈？希望实验室如何参与？","area");
+   add("links","代表性成果","可填写论文、项目或团队主页链接");
+  }
+ }
+ add("supports",strategic?"期望实验室提供的支持":"所需支持","","check",support);
+ if(choices.includes("其他"))add("other","其他支持","请补充说明");
+ if(strategic)add("outcome","预期合作成果","例如，联合申报专项、成果转化或共建联合实验室");
+ else add("output","预期产出","例如，初步验证假设、构建可复用工具或联合发布成果");
+ add("contact","联系人姓名","请填写姓名");
+ if(mode>0)add("position","职务／职称","请填写职务或专业职称");
+ add("unit",strategic?"所在单位":"所在单位或课题组",strategic?"请填写单位全称":"独立研究者可填“独立研究者”");
+ add("phone","手机号码","大陆手机号，或 +国家区号及号码","tel");
+ add("email","联系邮箱","name@institution.edu.cn","email");
+ u.useEffect(()=>{if(open)setReview(null)},[open]);
+ u.useEffect(()=>{if(review)title.current?.focus();else if(open)form.current?.querySelector("legend")?.scrollIntoView({block:"nearest"})},[review,open]);
+ function update(key,value){
+  setValues(v=>({...v,[key]:key==="supports"?[...(v.supports||[]).filter(x=>!support.includes(x)),...value]:value}));
+  setErrors(v=>({...v,[key]:undefined}));
+ }
+ function verify(e){
+  e.preventDefault();if(mode<0)return;
+  let err={},rows=[["意向合作模式",bX[mode].label]];
+  for(const {key,label,required,kind} of fields){
+   let value=key==="supports"?choices:values[key];
+   value=Array.isArray(value)?value.join("、"):(value||"").trim();
+   if(!value&&required)err[key]=(["check","select"].includes(kind)?"请选择":"请填写")+label+"。";
+   else if(key==="phone"&&!/^(?:1[3-9]\d{9}|\+[1-9]\d{6,14})$/.test(value.replace(/[\s()-]/g,"")))err[key]="请填写 11 位大陆手机号，或以 +国家区号 开头的国际号码。";
+   else if(key==="email"&&e.currentTarget.elements.namedItem("email").validity.typeMismatch)err[key]="请输入有效的邮箱地址。";
+   if(value)rows.push([label,value]);
+  }
+  setErrors(err);
+  const first=Object.keys(err)[0];
+  if(first){requestAnimationFrame(()=>{const wrap=document.getElementById("row-"+first);wrap?.scrollIntoView({block:"center"});wrap?.querySelector("textarea,input")?.focus({preventScroll:true})});return}
+  setReview(rows);
+ }
+ function field({key,label,placeholder,kind,required,options}){
+  let id="application-"+key,props={id,name:key,value:values[key]||"",required,placeholder,status:errors[key]?"error":undefined,"aria-invalid":!!errors[key],"aria-describedby":errors[key]?id+"-error":undefined,onChange:e=>update(key,e.target.value)};
+  const input=kind==="check"?re.jsx(bi.Group,{className:Et.supports,options,value:key==="supports"?choices:values[key]||[],onChange:v=>update(key,v)}):
+   kind==="select"?re.jsx(xi,{...props,className:Et.fullWidth,placeholder:"请选择或搜索学科",showSearch:true,options:disciplineOptions,value:values[key]||undefined,onChange:v=>update(key,v)}):
+   kind==="area"?re.jsx(Fb.TextArea,{...props,rows:3}):re.jsx(Fb,{...props,type:kind,autoComplete:["email","tel"].includes(kind)?kind:undefined});
+  return re.jsx("div",{id:"row-"+key,children:re.jsx(Yc,{label:label+(required?"":"（选填）"),required,htmlFor:id,error:errors[key],errorId:id+"-error",group:kind==="check",hint:kind==="check"?"可多选":undefined,children:input})},key)
+ }
+ const picker=re.jsxs("fieldset",{className:"co-mode",children:[
+  re.jsx("legend",{children:"您希望以哪种方式与我们合作？"}),
+  re.jsx("div",{className:"co-options",children:bX.map(({value,label},i)=>re.jsxs("label",{className:i===mode?"chosen":"",children:[
+   re.jsx("input",{type:"radio",name:"direction",value,checked:i===mode,required:true,onChange:()=>{onDirectionChange(value);setErrors({})}}),
+   re.jsx("strong",{children:label}),re.jsx("span",{children:hints[i]})
+  ]},value))})
+ ]});
+ return re.jsx($k,{title:"填写合作申请",chrome:"sectioned",open,onCancel:onClose,width:800,closable:{"aria-label":"关闭弹窗"},children:review?
+ re.jsxs("div",{className:Et.formStack,children:[
+ re.jsx("h3",{className:Et.cardTitle,ref:title,tabIndex:-1,children:"核对合作申请信息"}),
+ re.jsx(oN,{type:"info",title:"申请尚未提交。填写内容仅保留在当前页面，刷新或离开后将清除。"}),
+ re.jsx("dl",{className:Et.formStack,children:review.map(([label,value])=>re.jsxs("div",{children:[re.jsx("dt",{children:label}),re.jsx("dd",{style:{whiteSpace:"pre-wrap"},children:value})]},label))}),
+ re.jsxs(cT,{children:[re.jsx(Ko,{onClick:()=>setReview(null),children:"返回修改"}),re.jsx(Ko,{variant:"primary",onClick:onClose,children:"关闭"})]})]}):
+ re.jsxs("form",{ref:form,className:Et.formStack,onSubmit:verify,noValidate:true,children:[
+ picker,mode<0?re.jsx("p",{className:"co-note",children:"请选择合作意向，查看对应的申请内容。"}):re.jsxs(re.Fragment,{children:[
+ re.jsx("p",{className:"co-note",children:"首次申请无需提交原始数据。切换模式会保留已填内容，仅核对当前模式的信息。"}),
+ ...fields.flatMap(f=>f.key==="contact"?[re.jsx("h3",{className:"co-contact",children:"联系信息"},"contact-title"),field(f)]:[field(f)]),
+ re.jsxs(cT,{children:[re.jsx(Ko,{htmlType:"button",onClick:onClose,children:"取消"}),re.jsx(Ko,{variant:"primary",htmlType:"submit",children:"核对申请信息"})]})]})
+ ]})})
+}
+const Ma={target:"_blank",rel:"noopener noreferrer"};function vT({theme:e}){return re.jsxs("a",{href:"#top",className:Et.brand,children:[re.jsx("img",{src:e==="dark"?SW:vW,alt:""}),"书生·端砚"]})}function Hf({title:e,subtitle:t}){return re.jsxs("div",{className:Et.sectionHeading,children:[re.jsx("h2",{children:e}),t&&re.jsx("p",{children:t})]})}function ru({title:e,children:t,action:o,icon:r,number:l}){return re.jsxs("article",{className:Et.card,children:[l&&re.jsx("span",{className:Et.directionNumber,"aria-hidden":"true",children:l}),re.jsxs("h3",{className:Et.cardTitle,children:[r&&re.jsx("span",{className:Et.cardIcon,"aria-hidden":"true",children:r}),e]}),re.jsx("div",{className:Et.cardBody,children:t}),o&&re.jsx("div",{children:o})]})}function vX(){return re.jsx("div",{className:Et.threeColumns,children:Pr.map((s,c)=>re.jsxs(ru,{title:bX[c].label,number:String(c+1).padStart(2,"0"),children:[re.jsxs("dl",{className:Et.details,children:[re.jsxs("div",{children:[re.jsx("dt",{children:"适合课题"}),re.jsx("dd",{children:s.goal})]}),re.jsxs("div",{children:[re.jsx("dt",{children:"合作方式"}),re.jsx("dd",{children:s.approach})]}),s.extra&&re.jsxs("div",{children:[re.jsx("dt",{children:"合作机会"}),re.jsx("dd",{children:s.extra})]})]})]},s.name))})}function SX(){const[e,t]=u.useState("light"),[o,r]=u.useState(!1),[l,s]=u.useState(!1),[c,f]=u.useState(!1),[m,g]=u.useState();u.useEffect(()=>{document.documentElement.dataset.theme=e},[e]),u.useEffect(()=>{const resources = document.getElementById("resources");
     const updateFloating = () => s(resources.getBoundingClientRect().bottom <= 0);
     updateFloating();
     window.addEventListener("scroll",updateFloating,{passive:true});
@@ -868,6 +946,20 @@ footer ._contact_sje4q_40 a:hover{text-decoration:underline}
 
 @media(max-width:990px){footer ._footerGrid_sje4q_267{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:690px){footer ._footerGrid_sje4q_267{grid-template-columns:minmax(0,1fr)}}
+.co-mode{border:0;margin:0;padding:0;min-width:0}
+.co-mode legend,.co-contact{font-size:17px;font-weight:600;padding:0;margin:0 0 12px}
+.co-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.co-options label{display:grid;grid-template-columns:17px 1fr;align-content:start;align-items:center;gap:8px;padding:17px 13px;border:1px solid var(--border);border-radius:10px;cursor:pointer}
+.co-options strong{font-size:15px;line-height:1.5}
+.co-options input{width:16px;height:16px;margin:0;accent-color:var(--brand-ink)}
+.co-options span{grid-column:1/-1;font-size:14px;line-height:1.65;opacity:.82}
+.co-options label:hover{border-color:var(--brand-ink)}
+.co-options label.chosen{border-color:var(--brand-ink);color:var(--brand-ink);background:color-mix(in srgb,var(--brand-ink) 5%,transparent)}
+.co-options label:focus-within{outline:2px solid var(--brand-ink);outline-offset:2px}
+.co-note{font-size:14px;opacity:.78}
+.co-contact{border-top:1px solid var(--border);padding-top:16px;margin:6px 0 0}
+@media(max-width:735px){.co-options{grid-template-columns:1fr;gap:8px}.co-options label{padding:11px 12px;row-gap:3px}.co-options span{grid-column:2;font-size:13px;text-wrap:balance}}
+.co-options span{text-wrap:balance}
 </style>
 </head>
   <body>
