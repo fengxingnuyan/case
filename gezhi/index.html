@@ -656,14 +656,17 @@ re.jsx("button",{type:"button",onClick:e=>e.currentTarget.closest("dialog").clos
     margin-block: 0 var(--spacing-40);
     gap: var(--spacing-24);
 }
+#top ._heroCopy_sje4q_91 { container-type: inline-size; min-width: 0; }
 #page-title {
-    display: grid;
-    gap: var(--spacing-8);
+    display: flex;
+    align-items: baseline;
+    gap: .36em;
+    white-space: nowrap;
+    font-size: min(48px, 8.9cqi);
 }
-.gezhi-name {
+#page-title .gezhi-name {
     color: var(--brand-ink);
-    font-size: calc(var(--font-size-display) + var(--font-size-title));
-    letter-spacing: .035em;
+    font-size: 1.06em;
 }
 #top ._heroLead_sje4q_109 {
     font-weight: var(--font-weight-medium);
@@ -828,7 +831,7 @@ re.jsx("button",{type:"button",onClick:e=>e.currentTarget.closest("dialog").clos
         margin-block-end: var(--spacing-20);
     }
     #top ._illustration_sje4q_122 { width: min(80%, calc(var(--layout-breakpoint-sm) / 2)); }
-    .gezhi-name { font-size: calc(var(--font-size-display) + var(--font-size-md)); }
+
     .gezhi-highlights > div { padding-inline-start: var(--spacing-16); }
     .gezhi-highlights > div:nth-child(odd) { padding-inline-end: var(--spacing-8); }
     .gezhi-value { font-size: var(--font-size-xl); }
