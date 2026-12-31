@@ -1,15 +1,15 @@
-# 端砚 · 课程与实践 Demo
+# 书生·端砚｜AI 科普学习与实操平台
 
-当前版本：V6（2026-11-02）。单文件 HTML 交互原型。
+**[打开 V7 科普版](https://fengxingnuyan.github.io/case/)**
 
-- 在线演示：https://fengxingnuyan.github.io/case/
-- 离线使用：下载仓库中的 `index.html`，用浏览器打开。
-- 演示入口：课程 → 视频课 → 奖励与结业 → 演示证书；科研实践案例 → 课题空间 → 反馈与墨点。
-- 右下角“演示控制台”可切换加载、空白、失败、只读等状态。
+- 在首页输入问题或选择示例，点箭头复制问题并打开[端砚网页版](https://discovery.intern-ai.org.cn/chat/)，粘贴后自行发送。
+- 视频课程连接[端砚学院](https://discovery-academy.intern-ai.org.cn/courses/)，展示《AI4S科研通识课》总览和两个已开放的课节。观看视频和使用四项实战任务需要登录并报名。
+- 三个科研案例取自端砚「科研插件 → 套件 → 优质实践产物」。打开 [BRCA2](https://fengxingnuyan.github.io/case/#report/brca2)、[HER2](https://fengxingnuyan.github.io/case/#report/her2) 或 [队列比较](https://fengxingnuyan.github.io/case/#report/cohort) 即可阅读原报告。报告内嵌于单文件 HTML，支持离线查看，收藏记录仅保存在本机。
+- 原有[产品交互演示](https://fengxingnuyan.github.io/case/#courses)保留在侧栏底部「更多功能」中，可走查墨点、证书、贡献、课题空间等状态。
 
-课程视频为播放器占位；案例使用合成数据。研究名片、课题资产、贡献与墨点记录只保存在当前浏览器，不操作端砚线上账户。
+## V6 产品演示
 
-## V6 更新
+此区域使用占位播放器和合成案例数据。研究名片、课题资产、贡献与墨点记录只保存在当前浏览器，不操作端砚线上账户。
 
 - 系列学习奖励的 50% 分到课时，50% 在所有课时有效完成且通过轻量结课验证后领取。
 - 展示学习进度及已领／可领／待解锁；支持领取中、失败重试、刷新留存与防重复发奖。
